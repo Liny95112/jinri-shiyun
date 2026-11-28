@@ -1,3 +1,4 @@
+import { itemArt } from '../lib/itemArt'
 import { PixelCard } from './PixelUI'
 import type { Item } from '../types'
 
@@ -21,7 +22,7 @@ export function DexCard({ item, favorite, liked, disliked, onFavorite, onPrefere
 
   return <PixelCard className="dex-card">
     <div className="dex-card__main">
-      <span className="dex-card__icon" aria-hidden="true">{item.icon}</span>
+      <span className="dex-card__icon" aria-hidden="true">{itemArt(item.id) ? <img src={itemArt(item.id)} alt="" width={32} height={32} style={{ imageRendering: "pixelated" }} /> : item.icon}</span>
       <div className="dex-card__copy"><strong>{item.name}</strong><small>{details.join(' · ')}</small>
         <div className="dex-card__tags">{item.tags.slice(0, 3).map(tag => <span key={tag}>{tag}</span>)}</div>
       </div>

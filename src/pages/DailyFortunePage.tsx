@@ -1,20 +1,21 @@
+import { itemArt } from '../lib/itemArt'
 import { useEffect, useState } from 'react'
 import { useReducedMotion } from 'framer-motion'
 import { PixelButton, PixelCard } from '../components/PixelUI'
 import { fortuneCaption } from '../lib/dailyFortune'
 import type { DailyFortune, DrinkItem, FoodItem, Kind } from '../types'
-import jarIdle from '../assets/pixel/fortune/fortune_jar_idle.png'
-import jarShake01 from '../assets/pixel/fortune/fortune_jar_shake_01.png'
-import jarShake02 from '../assets/pixel/fortune/fortune_jar_shake_02.png'
-import jarShake03 from '../assets/pixel/fortune/fortune_jar_shake_03.png'
-import jarShake04 from '../assets/pixel/fortune/fortune_jar_shake_04.png'
-import jarShake05 from '../assets/pixel/fortune/fortune_jar_shake_05.png'
-import jarShake06 from '../assets/pixel/fortune/fortune_jar_shake_06.png'
-import fortunePaper from '../assets/pixel/fortune/fortune_paper.png'
-import fortuneBadge from '../assets/pixel/fortune/fortune_badge.png'
-import sparkle01 from '../assets/pixel/fx/sparkle_01.png'
-import sparkle02 from '../assets/pixel/fx/sparkle_02.png'
-import sparkle03 from '../assets/pixel/fx/sparkle_03.png'
+import jarIdle from '../assets/pixel/fortune/modern/fortune_jar_idle.png'
+import jarShake01 from '../assets/pixel/fortune/modern/fortune_jar_shake_01.png'
+import jarShake02 from '../assets/pixel/fortune/modern/fortune_jar_shake_02.png'
+import jarShake03 from '../assets/pixel/fortune/modern/fortune_jar_shake_03.png'
+import jarShake04 from '../assets/pixel/fortune/modern/fortune_jar_shake_04.png'
+import jarShake05 from '../assets/pixel/fortune/modern/fortune_jar_shake_05.png'
+import jarShake06 from '../assets/pixel/fortune/modern/fortune_jar_shake_06.png'
+import fortunePaper from '../assets/pixel/fortune/modern/fortune_paper.png'
+import fortuneBadge from '../assets/pixel/fortune/modern/fortune_badge.png'
+import sparkle01 from '../assets/pixel/fortune/modern/sparkle_01.png'
+import sparkle02 from '../assets/pixel/fortune/modern/sparkle_02.png'
+import sparkle03 from '../assets/pixel/fortune/modern/sparkle_03.png'
 import ramenIcon from '../assets/pixel/food/food_ramen.png'
 import sushiIcon from '../assets/pixel/food/food_sushi.png'
 import milkTeaIcon from '../assets/pixel/drink/drink_milk_tea.png'
@@ -37,6 +38,8 @@ const sparkleFrameMs = 65
 /** The four pilot icons are intentionally limited; other catalog names stay readable. */
 function pilotIcon(item?: FoodItem | DrinkItem) {
   if (!item) return null
+  const sprite = itemArt(item.id)
+  if (sprite) return sprite
   if (item.kind === 'food') {
     if (item.name.includes('拉面')) return ramenIcon
     if (item.name.includes('寿司')) return sushiIcon

@@ -1,3 +1,4 @@
+import emptyArt from '../assets/pixel/ui/empty.png'
 import { motion, type HTMLMotionProps } from 'framer-motion'
 import type { ReactNode } from 'react'
 
@@ -8,7 +9,7 @@ type ButtonProps = HTMLMotionProps<'button'> & {
 }
 
 export function PixelButton({ tone = 'coral', size = 'normal', className = '', children, ...props }: ButtonProps) {
-  return <motion.button whileTap={{ y: 3, scale: .985 }} transition={{ duration: .12 }} className={`pixel-button pixel-button--${tone} pixel-button--${size} ${className}`} {...props}>{children}</motion.button>
+  return <motion.button whileTap={{ y: 2 }} transition={{ duration: .12 }} className={`pixel-button pixel-button--${tone} pixel-button--${size} ${className}`} {...props}>{children}</motion.button>
 }
 
 export function PixelCard({ children, className = '' }: { children: ReactNode; className?: string }) {
@@ -23,8 +24,8 @@ export function SectionTitle({ number, title, hint }: { number: string; title: s
   return <div className="section-title"><span className="section-title__number">{number}</span><div><h2>{title}</h2>{hint && <p>{hint}</p>}</div></div>
 }
 
-export function EmptyState({ icon, title, text }: { icon: string; title: string; text: string }) {
-  return <div className="empty-state"><span className="empty-state__icon">{icon}</span><strong>{title}</strong><p>{text}</p></div>
+export function EmptyState({ title, text }: { title: string; text: string }) {
+  return <div className="empty-state"><img className="empty-state__icon pixel-sprite" src={emptyArt} alt="" width={48} height={48} /><strong>{title}</strong><p>{text}</p></div>
 }
 
 export function PixelModal({ title, children, onClose }: { title: string; children: ReactNode; onClose: () => void }) {

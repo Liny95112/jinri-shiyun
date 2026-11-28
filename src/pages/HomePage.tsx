@@ -4,13 +4,13 @@ import { APP_VERSION } from '../config'
 import { getHomePeriodCopy } from '../lib/recommend'
 import type { DailyFortune, DrinkItem, FoodItem, Kind } from '../types'
 import sparkle from '../assets/pixel/fx/sparkle_02.png'
-import fortuneBadge from '../assets/pixel/fortune/fortune_badge.png'
+import fortuneBadge from '../assets/pixel/fortune/modern/fortune_badge.png'
 import foodIcon from '../assets/pixel/home/home_food_icon.png'
 import drinkIcon from '../assets/pixel/home/home_drink_icon.png'
-import heartIcon from '../assets/pixel/home/icon_heart.png'
-import historyIcon from '../assets/pixel/home/icon_history.png'
-import favoriteIcon from '../assets/pixel/home/icon_favorite.png'
-import dexIcon from '../assets/pixel/home/icon_dex.png'
+import heartIcon from '../assets/pixel/ui/heart.png'
+import historyIcon from '../assets/pixel/ui/history.png'
+import favoriteIcon from '../assets/pixel/ui/favorite.png'
+import dexIcon from '../assets/pixel/ui/menu.png'
 
 export function HomePage({ onPick, onNavigate, onFortune, fortune, fortuneFood, fortuneDrink }: { onPick: (kind: Kind) => void; onNavigate: (page: 'preferences' | 'history' | 'favorites' | 'dex') => void; onFortune: () => void; fortune: DailyFortune | null; fortuneFood?: FoodItem; fortuneDrink?: DrinkItem }) {
   return <main className="page home-page">

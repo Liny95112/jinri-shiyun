@@ -1,13 +1,14 @@
+import { itemArt } from '../lib/itemArt'
 import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import { drinks, foods } from '../data/items'
 import type { Item, Kind, PickResult } from '../types'
-import machine from '../assets/pixel/machine/food_three_reel_machine.png'
-import leverIdle from '../assets/pixel/machine/machine_lever_idle.png'
-import leverPull from '../assets/pixel/machine/machine_lever_pull.png'
-import leverReturn from '../assets/pixel/machine/machine_lever_return.png'
-import light01 from '../assets/pixel/machine/machine_light_01.png'
-import light02 from '../assets/pixel/machine/machine_light_02.png'
+import machine from '../assets/pixel/machine/retro-red/food_three_reel_machine.png'
+import leverIdle from '../assets/pixel/machine/retro-red/machine_lever_idle.png'
+import leverPull from '../assets/pixel/machine/retro-red/machine_lever_pull.png'
+import leverReturn from '../assets/pixel/machine/retro-red/machine_lever_return.png'
+import light01 from '../assets/pixel/machine/retro-red/machine_light_01.png'
+import light02 from '../assets/pixel/machine/retro-red/machine_light_02.png'
 import genericFood from '../assets/pixel/home/home_food_icon.png'
 import genericDrink from '../assets/pixel/home/home_drink_icon.png'
 import ramen from '../assets/pixel/food/food_ramen.png'
@@ -15,16 +16,17 @@ import sushi from '../assets/pixel/food/food_sushi.png'
 import tonkotsu from '../assets/pixel/food/food_tonkotsu_ramen.png'
 import milkTea from '../assets/pixel/drink/drink_milk_tea.png'
 import coffee from '../assets/pixel/drink/drink_coffee.png'
-import sparkle01 from '../assets/pixel/fx/sparkle_01.png'
-import sparkle02 from '../assets/pixel/fx/sparkle_02.png'
-import sparkle03 from '../assets/pixel/fx/sparkle_03.png'
+import sparkle01 from '../assets/pixel/fx/modern/sparkle_01.png'
+import sparkle02 from '../assets/pixel/fx/modern/sparkle_02.png'
+import sparkle03 from '../assets/pixel/fx/modern/sparkle_03.png'
 import './rolling-machine.css'
 
 type RollingProps = { kind: Kind; result: PickResult; onComplete: () => void; options?: Item[]; servingReveal?: boolean; quick?: boolean }
 type MachinePhase = 'idle' | 'pull' | 'return' | 'spin' | 'slowing' | 'stopped'
 
 function displayIcon(item: Item): string {
-  if (item.id === 'tonkotsu-ramen') return tonkotsu
+  const exact = itemArt(item.id)
+  if (exact) return exact
   if (item.kind === 'food') {
     if (item.name.includes('拉面')) return ramen
     if (item.name.includes('寿司')) return sushi
@@ -120,7 +122,7 @@ function MachineRollingPage({ kind, result, onComplete, quick = false }: Rolling
     <h1>今日点单机</h1>
     <p className="machine-intro">轻轻一拉，决定今天{kind === 'food' ? '吃' : '喝'}什么。</p>
     <div className={`machine-stage machine-stage--${phase}${hidden ? ' machine-stage--paused' : ''}${stoppedCount === 3 ? ' machine-stage--hit' : ''}`}>
-      <img className="machine-body" src={machine} alt="木质像素三栏幸运机" draggable={false} />
+      <img className="machine-body" src={machine} alt="现代像素三栏点单机" draggable={false} />
       <span className="machine-sign" aria-hidden="true">今日食运</span>
       <div className="machine-reels" role="img" aria-label={stoppedCount === 3 ? `三个滚轮均停在${result.item.name}` : '三个像素滚轮'}>
         {[0, 1, 2].map(index => <ReelWindow key={index} index={index} icons={reelIcons} winner={winner} spinning={spinning} stopped={index < stoppedCount} quick={quick} />)}
@@ -152,7 +154,7 @@ function LegacyRollingPage({ kind, result, onComplete, options }: RollingProps) 
     return () => { window.clearInterval(interval); window.clearTimeout(timeout); if (revealTimeout) window.clearTimeout(revealTimeout) }
   }, [candidates, reducedMotion, result.item])
   return <main className="page rolling-page"><div className="eyebrow">QUEST 02 / 命运转盘</div><h1>食运加载中<span className="loading-dots">...</span></h1><p>叮叮咚咚，正在替你挑选好心情</p>
-    <div className="slot-machine"><div className="slot-top">✦ 今日食运抽取机 ✦</div><div className="slot-window"><div className="slot-fade slot-fade--top" /><motion.div key={current.id} initial={{ y: -22, opacity: .3, scale: .88 }} animate={{ y: 0, opacity: 1, scale: 1 }} transition={{ duration: .09 }} className="slot-item"><span>{current.icon}</span><strong>{current.name}</strong></motion.div><div className="slot-fade slot-fade--bottom" /></div><div className="slot-footer">♥　♥　♥</div></div>
+    <div className="slot-machine"><div className="slot-top">✦ 今日食运抽取机 ✦</div><div className="slot-window"><div className="slot-fade slot-fade--top" /><motion.div key={current.id} initial={{ y: -22, opacity: .3, scale: .88 }} animate={{ y: 0, opacity: 1, scale: 1 }} transition={{ duration: .09 }} className="slot-item"><img src={displayIcon(current)} className="pixel-sprite" width={64} height={64} alt="" /><strong>{current.name}</strong></motion.div><div className="slot-fade slot-fade--bottom" /></div><div className="slot-footer">♥　♥　♥</div></div>
     <div className="rolling-progress"><div className="rolling-progress__bar" /></div><p className="rolling-note">请稍等，命运正在翻菜单…</p>
   </main>
 }

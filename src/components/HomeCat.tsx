@@ -7,10 +7,10 @@ type CatPose = { x: number; anchor: Anchor; action: 'idle' | 'walk'; direction: 
 
 // Native 160x96 scene coordinates. The cat stays on the pavement and never leaves the frame.
 const ANCHORS = [28, 75, 122] as const
-const catSprites = import.meta.glob('../assets/pixel/home/cat/home_cat_*.png', {
+const catSprites = import.meta.glob('../assets/pixel/home/cat-modern/home_cat_*.png', {
   eager: true, query: '?url', import: 'default'
 }) as Record<string, string>
-const sprite = (name: string) => catSprites[`../assets/pixel/home/cat/${name}.png`]
+const sprite = (name: string) => catSprites[`../assets/pixel/home/cat-modern/${name}.png`]
 const between = (min: number, max: number) => min + Math.random() * (max - min)
 
 export function HomeCat({ time }: { time: ShopTime }) {
@@ -101,7 +101,7 @@ export function HomeCat({ time }: { time: ShopTime }) {
     ? sprite(`${baseName}walk_${pose.direction}_${String(pose.frame).padStart(2, '0')}`)
     : sprite(`${baseName}idle_${String(idleFrame).padStart(2, '0')}`)
 
-  return <div className="pixel-scene__cat" style={{ left: pose.x }} data-cat-anchor={pose.anchor} data-cat-state={pose.action} data-cat-x={pose.x} data-cat-frame={pose.action === 'walk' ? pose.frame : idleFrame}>
+  return <div className="pixel-scene__cat" style={{ left: pose.x }} data-cat-anchor={pose.anchor} data-cat-state={pose.action} data-cat-direction={pose.direction} data-cat-x={pose.x} data-cat-frame={pose.action === 'walk' ? pose.frame : idleFrame}>
     <img src={source} alt="" width="24" height="24" />
   </div>
 }

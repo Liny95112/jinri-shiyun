@@ -1,14 +1,18 @@
+import confirmHeart from '../assets/pixel/ui/heart.png'
+import favoriteArt from '../assets/pixel/ui/favorite.png'
+import { itemArt } from '../lib/itemArt'
 import { useEffect, useRef, useState } from 'react'
 import { AnimatePresence, useReducedMotion } from 'framer-motion'
 import { PixelButton, PixelCard, PixelModal } from '../components/PixelUI'
 import type { Item, Kind, PickResult } from '../types'
-import sparkle01 from '../assets/pixel/fx/sparkle_01.png'
-import sparkle02 from '../assets/pixel/fx/sparkle_02.png'
-import sparkle03 from '../assets/pixel/fx/sparkle_03.png'
-import coolSparkle from '../assets/pixel/fx/result_cool_sparkle.png'
-import steamSheet from '../assets/pixel/fx/result_steam_sheet.png'
-import servingTray from '../assets/pixel/fx/result_serving_tray.png'
-import tonkotsuRamen from '../assets/pixel/food/food_tonkotsu_ramen.png'
+import sparkle01 from '../assets/pixel/fx/modern/sparkle_01.png'
+import sparkle02 from '../assets/pixel/fx/modern/sparkle_02.png'
+import sparkle03 from '../assets/pixel/fx/modern/sparkle_03.png'
+import coolSparkle01 from '../assets/pixel/fx/modern/cool_sparkle_01.png'
+import coolSparkle02 from '../assets/pixel/fx/modern/cool_sparkle_02.png'
+import coolSparkle03 from '../assets/pixel/fx/modern/cool_sparkle_03.png'
+import steamSheet from '../assets/pixel/fx/modern/steam_sheet.png'
+import servingTray from '../assets/pixel/ui/tray.png'
 import genericFoodIcon from '../assets/pixel/home/home_food_icon.png'
 import genericDrinkIcon from '../assets/pixel/home/home_drink_icon.png'
 import './result-serving.css'
@@ -61,12 +65,12 @@ export function ResultPage({ kind, result, favorite, accepted, onAccept, onRerol
   }, [])
 
   const verb = kind === 'food' ? '吃' : '喝'
-  const icon = result.item.id === 'tonkotsu-ramen' ? tonkotsuRamen : kind === 'food' ? genericFoodIcon : genericDrinkIcon
+  const icon = itemArt(result.item.id) ?? (kind === 'food' ? genericFoodIcon : genericDrinkIcon)
   const tags = menuTags(result.item)
   const warmEffect = result.item.id === 'tonkotsu-ramen' ||
     (result.item.kind === 'drink' && result.item.temperatures.includes('hot') && !result.item.temperatures.includes('iced'))
   const coolEffect = result.item.kind === 'drink' && result.item.temperatures.includes('iced')
-  const sparkleFrames = coolEffect ? [coolSparkle, coolSparkle, coolSparkle] : [sparkle01, sparkle02, sparkle03]
+  const sparkleFrames = coolEffect ? [coolSparkle01, coolSparkle02, coolSparkle03] : [sparkle01, sparkle02, sparkle03]
 
   function lockForTransition() {
     actionLock.current = true
@@ -128,11 +132,11 @@ export function ResultPage({ kind, result, favorite, accepted, onAccept, onRerol
       <p className="result-menu-card__hint">{result.hint}</p>
       <div className="result-menu-card__reason"><span>食运精灵说</span><p>{result.reason}</p></div>
       <button className={`favorite-toggle result-menu-card__favorite ${favorite ? 'is-favorite' : ''}`} onClick={() => { setFavoritePulse(pulse => pulse + 1); onFavorite() }} disabled={!ready || busy} type="button" aria-pressed={favorite}>
-        <span key={favoritePulse} className={favoritePulse ? 'result-menu-card__favorite-star is-pulsing' : 'result-menu-card__favorite-star'}>{favorite ? '★' : '☆'}</span> {favorite ? '已放进收藏' : '放进收藏夹'}
+        <span key={favoritePulse} className={favoritePulse ? 'result-menu-card__favorite-star is-pulsing' : 'result-menu-card__favorite-star'}>{favorite ? <img src={favoriteArt} alt="" width={16} height={16} className="pixel-sprite" /> : '☆'}</span> {favorite ? '已放进收藏' : '放进收藏夹'}
       </button>
     </PixelCard>
     <div className="result-actions" aria-busy={!ready || busy}>
-      {confirmBurst && <span className="result-actions__confirm-burst" aria-hidden="true"><img src={sparkle02} className="pixel-sprite" alt="" /> ♡</span>}
+      {confirmBurst && <span className="result-actions__confirm-burst" aria-hidden="true"><img src={confirmHeart} className="pixel-sprite" alt="" /></span>}
       {accepted ? <>
         <PixelButton size="large" whileTap={{ y: 2, scale: 1 }} onClick={onHome} disabled={!ready} className="full-width">{fortuneMode ? '返回今日食签 ↗' : '返回小食堂 ↗'}</PixelButton>
         <p className="action-hint">已记入最近吃喝，祝你今天胃口好 ♡</p>

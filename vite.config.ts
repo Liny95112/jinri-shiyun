@@ -32,7 +32,24 @@ export default defineConfig({
           { src: `${base}icon.svg`, sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' }
         ]
       },
-      workbox: { navigateFallback: `${base}index.html`, globPatterns: ['**/*.{js,css,html,svg,png,ico}'] }
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,png,ico}'],
+        // Online visits should read the current Pages HTML before falling back offline.
+        navigateFallback: null,
+        directoryIndex: null,
+        runtimeCaching: [{
+          urlPattern: ({ request, url, sameOrigin }) => {
+            const home = new URL('.', self.location.href).pathname
+            return request.mode === 'navigate' && sameOrigin &&
+              url.pathname === home
+          },
+          handler: 'NetworkOnly',
+          options: {
+            fetchOptions: { cache: 'reload' },
+            precacheFallback: { fallbackURL: `${base}index.html` }
+          }
+        }]
+      }
     })
   ]
 })

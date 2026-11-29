@@ -33,11 +33,15 @@ export default defineConfig({
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,ico}'],
+        globPatterns: ['**/*.{js,css,html,svg,ico}', '*.png', 'assets/home_*.png', 'assets/food_three_reel_machine-*.png'],
         // Online visits should read the current Pages HTML before falling back offline.
         navigateFallback: null,
         directoryIndex: null,
         runtimeCaching: [{
+          urlPattern: ({ request, sameOrigin }) => sameOrigin && request.destination === 'image',
+          handler: 'CacheFirst',
+          options: { cacheName: 'jinri-shiyun-images-v1' }
+        }, {
           urlPattern: ({ request, url, sameOrigin }) => {
             const home = new URL('.', self.location.href).pathname
             return request.mode === 'navigate' && sameOrigin &&

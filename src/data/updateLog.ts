@@ -8,11 +8,12 @@ export interface UpdateLogEntry {
 // Keep entries in step with CHANGELOG.md. Only showPopup: true announces an upgrade.
 export const UPDATE_LOG: UpdateLogEntry[] = [
   {
-    version: '1.0.0', date: '2026-11-28', showPopup: true,
-    sections: [{ title: '好运小食堂换新装', items: [
-      '281 款食物和 344 款饮品都有了各自的像素图标。',
-      '首页换上现代街角小店，早晨、白天、夜晚各有不同氛围。',
-      '复古红点单机、今日食签、上菜卡片和巡店小猫也换新了。'
+    version: '1.0.0', date: '2026-11-29', showPopup: true,
+    sections: [{ title: '🎨 好运小食堂焕新啦！', items: [
+      '全新精细像素美术，吃喝图标更加生动。',
+      '美食图鉴升级为复古咖啡馆菜单。',
+      '吃喝条件选择与推荐结果页全面焕新。',
+      '保留熟悉的抽取玩法，让每天的美味选择更有仪式感。'
     ] }]
   },
   {

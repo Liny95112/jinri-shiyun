@@ -101,16 +101,19 @@ export function ResultPage({ kind, result, favorite, accepted, onAccept, onRerol
 
   return <main className={`page result-page result-page--serving ${quickReveal ? 'is-quick' : ''} ${confirmBurst ? 'is-confirmed' : ''} ${reduced ? 'is-reduced' : ''}`}>
     <div className="result-intro">
-      <span className="eyebrow">PIXEL CAFE / 今日上菜</span>
+      <span className="eyebrow">好运小食堂 · 今日上菜</span>
       <h1>今天{verb}什么</h1>
-      <p>今天这份幸运，刚刚出炉。</p>
+
     </div>
     <PixelCard className="result-card result-menu-card">
       <div className="result-menu-card__top">
         <img src={sparkle02} className="pixel-sprite" alt="" />
-        <strong>小食堂 · 今日推荐</strong>
-        <span>{accepted ? '已选定' : '刚出炉'}</span>
+        <strong>今日推荐</strong>
+        <span>{accepted ? '已选定' : '已上桌'}</span>
       </div>
+      <button className={`favorite-toggle result-menu-card__favorite ${favorite ? 'is-favorite' : ''}`} onClick={() => { setFavoritePulse(pulse => pulse + 1); onFavorite() }} disabled={!ready || busy} type="button" aria-pressed={favorite}>
+        <span key={favoritePulse} className={favoritePulse ? 'result-menu-card__favorite-star is-pulsing' : 'result-menu-card__favorite-star'}>{favorite ? <img src={favoriteArt} alt="" width={16} height={16} className="pixel-sprite" /> : '☆'}</span> {favorite ? '已放进收藏' : '放进收藏夹'}
+      </button>
       <div className={`result-menu-card__stage ${coolEffect ? 'is-cool' : warmEffect ? 'is-warm' : 'is-food'}`} aria-hidden="true">
         <div className="result-menu-card__stage-edge" />
         <img src={servingTray} className="result-menu-card__tray pixel-sprite" alt="" />
@@ -124,16 +127,14 @@ export function ResultPage({ kind, result, favorite, accepted, onAccept, onRerol
         {sparkleFrames.map((src, index) => <img key={index} src={src} className={`result-menu-card__sparkle result-menu-card__sparkle--${index + 1} pixel-sprite`} alt="" />)}
       </div>
       <div className="result-menu-card__copy">
-        <span className="result-menu-card__eyebrow">{kind === 'food' ? 'TODAY’S FOOD' : 'TODAY’S DRINK'}</span>
+  
         <h2>{result.item.name}</h2>
         <p>{accepted ? '好耶！今天就和它约会吧。' : result.item.line}</p>
       </div>
       <div className="result-menu-card__tags">{tags.map((tag, index) => <span key={index}>{tag}</span>)}</div>
       <p className="result-menu-card__hint">{result.hint}</p>
-      <div className="result-menu-card__reason"><span>食运精灵说</span><p>{result.reason}</p></div>
-      <button className={`favorite-toggle result-menu-card__favorite ${favorite ? 'is-favorite' : ''}`} onClick={() => { setFavoritePulse(pulse => pulse + 1); onFavorite() }} disabled={!ready || busy} type="button" aria-pressed={favorite}>
-        <span key={favoritePulse} className={favoritePulse ? 'result-menu-card__favorite-star is-pulsing' : 'result-menu-card__favorite-star'}>{favorite ? <img src={favoriteArt} alt="" width={16} height={16} className="pixel-sprite" /> : '☆'}</span> {favorite ? '已放进收藏' : '放进收藏夹'}
-      </button>
+      <div className="result-menu-card__reason"><span>店长推荐语</span><p>{result.reason}</p></div>
+
     </PixelCard>
     <div className="result-actions" aria-busy={!ready || busy}>
       {confirmBurst && <span className="result-actions__confirm-burst" aria-hidden="true"><img src={confirmHeart} className="pixel-sprite" alt="" /></span>}

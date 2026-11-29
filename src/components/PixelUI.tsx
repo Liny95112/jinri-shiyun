@@ -1,4 +1,4 @@
-import emptyArt from '../assets/pixel/ui/empty.png'
+import emptyArt from '../assets/pixel/menu/bento.png'
 import { motion, type HTMLMotionProps } from 'framer-motion'
 import type { ReactNode } from 'react'
 

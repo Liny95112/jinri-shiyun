@@ -1,0 +1,89 @@
+.menu-album .album-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;padding:10px 0;border-bottom:3px double #988068}
+.album-heading h1{margin:0;color:#304e45;font-size:clamp(19px,5vw,26px);line-height:1.25}
+.menu-album .dex-tabs{display:flex;margin:0;gap:3px;flex:none}
+.menu-album .dex-tabs button{min-width:48px;padding:2px 6px}
+.menu-album .dex-search{margin:0}
+.menu-album .dex-filters{margin:4px 0;padding:0;gap:4px}
+.menu-album .dex-filters .filter-chip{background:transparent;border:0;border-bottom:2px solid transparent;box-shadow:none;color:#685343;padding:4px 9px;text-shadow:none}
+.menu-album .dex-filters .is-selected{color:#265945;border-bottom-color:#48735c;background:#e6edde}
+.album-toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0;color:#685343;font-size:12px;font-weight:700}
+.album-toolbar span{min-width:0;overflow-wrap:anywhere}
+.menu-album .album-toolbar .dex-draw{min-height:44px;margin:0;padding:0 8px;flex:none;font-size:13px}
+.menu-album .dex-list{gap:0;background:#fffaf0;border-left:4px solid #8e6755;border-block:2px solid #a88e73;box-shadow:2px 3px #e2d0b7}
+.menu-album .album-entry{display:grid;grid-template-columns:128px minmax(0,1fr);grid-template-rows:auto auto;column-gap:8px;align-content:center;padding:8px 10px 8px 4px;border-bottom:1px dashed #d5c0a5}
+.album-entry .dex-card__icon{grid-row:span 2;align-self:center;width:128px;height:128px}
+.album-entry .dex-card__icon img{width:128px;height:128px;max-width:none;object-fit:contain}
+.album-entry .dex-card__copy{align-self:end}
+.album-entry .dex-card__copy strong{font-size:18px;line-height:1.3}
+.album-entry .dex-card__tags{margin-top:4px}
+.album-entry .dex-card__tags span{background:transparent;border:0;border-left:2px solid #c7a779;padding:1px 4px}
+.album-entry .dex-card__actions{display:flex;gap:0;margin:0;align-self:start}
+.album-entry .dex-card__actions button{width:44px;height:44px;min-height:44px;background:transparent;border:0;font-size:0;position:relative}
+.album-entry .dex-card__actions button:before{margin:0;width:18px;height:18px}
+.album-entry .dex-card__actions button.is-active{background:#dfebd8;box-shadow:inset 0 -3px #57785f}
+.album-entry button:active{transform:translateY(2px)}
+@media(max-width:350px){.menu-album .album-entry{column-gap:3px;padding-right:3px}.album-entry .dex-card__copy strong{font-size:16px}}
+.menu-album .album-heading h1{font-size:clamp(18px,5vw,24px);letter-spacing:.03em;text-shadow:none;color:#304e45;margin:0}
+/* Walnut cover, brass binding and removable cream recipe leaves. */
+.app-shell:has(.menu-album){background:#362c29}
+.app-shell:has(.menu-album) .app-header{background:#322b28;color:#f4e7cf;border-bottom:2px solid #ab8860}
+.menu-album{background:repeating-linear-gradient(90deg,#3c302c 0 5px,#3e322e 5px 7px,#3c302c 7px 24px);min-height:100vh;color:#f5e7d2}
+.menu-album .album-cover{background:#4b5143;border:1px solid #94866b;outline:2px solid #292723;box-shadow:3px 4px #30251f;padding:12px}
+.menu-album .album-heading{border:0;margin:0 0 9px;padding:0;align-items:center}
+.menu-album .album-heading h1{color:#fff5dc;font-size:clamp(19px,5.5vw,25px);letter-spacing:.04em}
+.menu-album .dex-tabs{align-self:stretch}
+.menu-album .dex-tabs button{min-width:40px;color:#ede1c9;border:0;border-bottom:2px solid transparent;background:transparent;box-shadow:none}
+.menu-album .dex-tabs button.active{border:0;border-bottom:2px solid #e5bf7c;background:#394235;color:#fff9e6}
+.menu-album .dex-search{border:0;border-left:3px solid #b19465;background:#fbf3e3;box-shadow:none}
+.menu-album .dex-search input{background:transparent;color:#403329}
+.menu-album .dex-filters{margin:5px 0 -3px}
+.menu-album .dex-filters .filter-chip{color:#f4ead6}
+.menu-album .dex-filters .is-selected{color:#fff5da;background:#384333;border-bottom-color:#dbb778}
+.menu-album .album-toolbar{color:#f3e4ce;margin:12px 0;font-size:13px}
+.menu-album .dex-list{background:transparent;border:0;box-shadow:none;gap:10px}
+.menu-album .album-entry{position:relative;background:#f6eddb;border:1px solid #bdab8a;border-left:4px solid #c7a371;box-shadow:2px 3px #2f2521;padding:8px 7px;column-gap:9px}
+.menu-album .album-entry:before{content:"";position:absolute;top:5px;left:5px;width:4px;height:4px;background:#886a48}
+.menu-album .dex-card__icon{background:#eadfc9;box-shadow:inset 0 -2px #d5c6aa}
+.album-caption{display:flex;justify-content:space-between;gap:4px;align-items:center;color:#745630;font-size:11px;font-weight:700;margin-bottom:2px}
+.menu-album .dex-card__copy strong{font-size:clamp(17px,4.9vw,21px);color:#3d3028}
+.menu-album .dex-card__copy small{font-size:12px;color:#665443}
+.menu-album .dex-card__tags span{font-size:11px;color:#64523f;border-color:#b89764}
+.menu-album .dex-card__actions button:before{box-sizing:content-box;background-color:#ecdfc7;padding:4px;background-size:16px;border:1px solid #bfa98a}
+.menu-album .dex-card__actions button[aria-pressed=true]{background:transparent;box-shadow:none}
+.menu-album .dex-card__actions button[aria-pressed=true]:before{background-color:#cfddbb;border-color:#516746;box-shadow:0 2px #516746}
+.menu-album .empty-state{color:#fff3dd}
+@media(max-width:350px){.menu-album .album-entry{column-gap:5px;padding-inline:4px}.menu-album .album-cover{padding:8px}}
+.dex-page.menu-album .album-cover button[aria-pressed="true"]{color:#fff7df;background:#323d32;border:0;border-bottom:2px solid #e3be83;text-shadow:none}.dex-page.menu-album .album-cover .dex-tabs button:not(.active){color:#3b342e}
+
+/* Café palette: the same brass signal marks selection on wood and paper. */
+.app-shell:has(.menu-album){
+  --walnut:#332923;--wood:#514034;--paper:#F3E7D1;--brass:#CDA56D;
+  --sage:#9FB092;--espresso:#3c2d24;--annotation:#654d39;
+  background:var(--walnut)
+}
+.app-shell:has(.menu-album) .app-header,.menu-album .album-cover{
+  background:var(--wood);color:var(--paper);border-color:#796249;box-shadow:none;outline:0
+}
+.app-shell:has(.menu-album) .app-header button{background:var(--paper);color:var(--espresso);border-color:var(--brass);box-shadow:none}
+.menu-album{background:var(--walnut);color:var(--paper)}
+.menu-album .album-heading h1,.menu-album .album-toolbar{color:var(--paper)}
+.dex-page.menu-album .album-cover :is(.dex-tabs,.dex-filters) button:not([aria-pressed=true]){
+  background:transparent;border-image:none;border-color:transparent;color:var(--paper);box-shadow:none;text-shadow:none
+}
+.dex-page.menu-album .album-cover button[aria-pressed=true],.dex-page.menu-album .album-toolbar .dex-draw{
+  border-image:none;background:var(--brass);color:var(--espresso);border-color:var(--brass);box-shadow:none;text-shadow:none
+}
+.menu-album .dex-search,.menu-album .dex-search input{background:var(--paper);color:var(--espresso);border-color:var(--brass)}
+.menu-album .dex-search input::placeholder{color:var(--annotation);opacity:1}
+.menu-album .dex-filters{scrollbar-color:var(--brass) var(--wood)}
+.menu-album .album-entry{background:var(--paper);border-color:#d5c4a8;border-left-color:var(--brass);box-shadow:0 1px #49382c}
+.menu-album .dex-card__icon{background:#ebddc5;box-shadow:none}
+.menu-album .album-entry:before{background:var(--brass)}
+.menu-album .dex-card__copy strong{color:var(--espresso)}
+.menu-album :is(.album-caption,.dex-card__copy small,.dex-card__tags span){color:var(--annotation)}
+.menu-album .dex-card__tags span{border-color:var(--brass)}
+.menu-album .dex-card__actions button:before{background-color:#ede1cd;border-color:#c8b79d}
+.menu-album .dex-card__actions button[aria-pressed=true]:before{background-color:var(--brass);border-color:var(--annotation);box-shadow:0 2px var(--annotation)}
+.menu-album :is(button,input):focus-visible{outline:2px solid var(--sage);outline-offset:1px}
+.menu-album .album-entry button:focus-visible{outline-color:var(--annotation)}
+.menu-album .empty-state :is(strong,p){color:var(--espresso)}

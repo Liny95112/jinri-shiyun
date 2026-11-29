@@ -107,3 +107,38 @@
 @media(prefers-reduced-motion:reduce){.result-page--serving.is-confirmed .result-menu-card__icon{animation:none}}
 
 .result-page--serving.is-confirmed .result-menu-card__icon{animation:result-confirm-nod 380ms steps(1,end) both}
+
+/* Walnut counter and cream service ticket, shared visually with the order slip. */
+.app-shell:has(.result-page--serving){background:#332923}
+.app-shell:has(.result-page--serving) .app-header{background:#514034;color:#f3e7d1;border-color:#cda56d}
+.app-shell:has(.result-page--serving) .app-header button{background:#f3e7d1;color:#332923;border-color:#cda56d;box-shadow:none}
+.result-page--serving{background:#332923;color:#f3e7d1;min-height:85vh}
+.result-page--serving .result-intro{padding-left:12px;border-left:4px solid #cda56d}
+.result-page--serving .result-intro .eyebrow{color:#cda56d}
+.result-page--serving .result-intro h1{color:#f3e7d1;text-shadow:none;margin-top:3px}
+.result-page--serving .result-menu-card{background:#f3e7d1;color:#332923;border:1px solid #cda56d;border-top:4px solid #cda56d;box-shadow:2px 3px #281f1b;padding:14px}
+.result-page--serving .result-menu-card:before,.result-page--serving .result-menu-card__stage-edge,.result-page--serving .result-menu-card__icon:before,.result-page--serving .result-menu-card__icon:after{display:none}
+.result-page--serving .result-menu-card__top{min-height:44px;padding:0 105px 0 0;border:0}
+.result-page--serving .result-menu-card__top strong{font-size:15px;color:#514034}
+.result-page--serving .result-menu-card__top>span{border:0;background:none;color:#68503b;margin:0;padding:0}
+.result-page--serving .result-menu-card__favorite{position:absolute;top:14px;right:14px;width:auto;margin:0;min-height:44px;border:0;background:transparent;color:#514034;box-shadow:none}
+.result-page--serving .result-menu-card__favorite.is-favorite{background:#e5d0ac;color:#332923}
+.result-page--serving .result-menu-card__stage:is(.is-cool,.is-warm,.is-food){height:165px;background:#eadcc5;border:0;border-bottom:3px solid #cda56d;margin:0 0 12px}
+.result-page--serving .result-menu-card__icon{width:128px;height:128px;margin-left:-64px;bottom:17px;border:0;background:none;box-shadow:none}
+.result-page--serving .result-menu-card__sprite{width:128px;height:128px}
+.result-page--serving .result-menu-card h2{font-size:clamp(23px,6vw,30px);color:#332923}
+.result-page--serving .result-menu-card__copy p,.result-page--serving .result-menu-card__hint{font-size:13px;color:#604935}
+.result-page--serving .result-menu-card__tags span{border:0;border-left:2px solid #cda56d;background:transparent;color:#514034;font-size:12px}
+.result-page--serving .result-menu-card__tags span:first-child{background:transparent;border-color:#9fb092}
+.result-page--serving .result-menu-card__reason{background:transparent;box-shadow:none;border:0;border-top:1px dashed #aa8963;padding:10px 0 0}
+.result-page--serving .result-menu-card__reason span{background:transparent;color:#76442f;font-size:13px}
+.result-page--serving .result-menu-card__reason p{color:#514034;font-size:14px;line-height:1.55}
+.result-page--serving .result-actions .pixel-button{border:1px solid #927755;border-bottom-width:3px;box-shadow:none;min-height:48px;text-shadow:none}
+.result-page--serving .result-actions .pixel-button--coral{background:#cda56d;color:#332923}
+.result-page--serving .result-actions .pixel-button--cream{background:#514034;color:#f3e7d1}
+.result-page--serving .action-hint{color:#f3e7d1}
+.result-page--serving:not(.is-quick) .result-menu-card__icon{animation-delay:100ms}
+.result-page--serving .result-menu-card__favorite{animation-delay:.45s}
+.result-page--serving.is-quick .result-menu-card__favorite{animation-delay:.25s}
+@media(prefers-reduced-motion:reduce){.result-page--serving.is-confirmed .result-menu-card__icon{animation:none}}
+.result-page--serving.is-reduced.is-confirmed .result-menu-card__icon{animation:none}

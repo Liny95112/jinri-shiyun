@@ -52,12 +52,12 @@ export function DexPage({ kind, query, filterKey, state, onKindChange, onQueryCh
     ? `找到 ${visible.length} 个${kind === 'food' ? '美食' : '饮品'}`
     : `当前：${selected.label}${search ? ` · 搜索“${query.trim()}”` : ''} · ${visible.length} 个结果`
 
-  return <main className="page dex-page">
-    <div className="page-intro"><div className="eyebrow">PIXEL FOOD DEX / 美食图鉴</div><h1>翻翻今日菜单 📖</h1><p>收录的小美味都在这里，喜欢的记得做个标记。</p></div>
-    <div className="tab-row dex-tabs"><button type="button" className={kind === 'food' ? 'active' : ''} aria-pressed={kind === 'food'} onClick={() => onKindChange('food')}>🍜 美食</button><button type="button" className={kind === 'drink' ? 'active' : ''} aria-pressed={kind === 'drink'} onClick={() => onKindChange('drink')}>🥤 饮品</button></div>
+  return <main className="page dex-page menu-album">
+    <section className="album-cover"><header className="album-heading"><h1>翻翻今日菜单</h1>
+    <div className="tab-row dex-tabs"><button type="button" className={kind === 'food' ? 'active' : ''} aria-pressed={kind === 'food'} onClick={() => onKindChange('food')}>美食</button><button type="button" className={kind === 'drink' ? 'active' : ''} aria-pressed={kind === 'drink'} onClick={() => onKindChange('drink')}>饮品</button></div></header>
     <label className="dex-search"><span aria-hidden="true">⌕</span><input type="search" aria-label={`搜索${kind === 'food' ? '美食' : '饮品'}名称`} placeholder={kind === 'food' ? '找找想吃的，例如拉面' : '找找想喝的，例如奶茶'} value={query} maxLength={40} onChange={event => onQueryChange(event.target.value)} /></label>
     <div className="dex-filters" role="group" aria-label="分类筛选">{filters.map(filter => <FilterChip key={filter.key} selected={selected.key === filter.key} onClick={() => onFilterChange(filter.key)}>{filter.label}</FilterChip>)}</div>
-    <div className="dex-summary"><span>✦ {countText}</span><small>从眼前这些选项里抽取</small></div>
-    {visible.length ? <><PixelButton tone="mint" className="full-width dex-draw" onClick={() => onDraw(visible)}>🎲 在这里面帮我选一个</PixelButton><div className="dex-list">{visible.map(item => <DexCard key={item.id} item={item} favorite={state.favorites.includes(item.id)} liked={liked.includes(item.name)} disliked={disliked.includes(item.name)} onFavorite={onFavorite} onPreference={onPreference} />)}</div></> : <div className="dex-empty"><EmptyState title="这里暂时什么都没有" text="没找到这个，好像还没收录呢。换个分类看看吧～" /><PixelButton tone="cream" onClick={() => { onQueryChange(''); onFilterChange('all') }}>清除筛选</PixelButton></div>}
+    </section><div className="album-toolbar"><span aria-live="polite">{countText}</span>{visible.length > 0 && <PixelButton tone="mint" className="dex-draw" onClick={() => onDraw(visible)}>帮我选一个</PixelButton>}</div>
+    {visible.length ? <><div className="dex-list">{visible.map(item => <DexCard key={item.id} item={item} favorite={state.favorites.includes(item.id)} liked={liked.includes(item.name)} disliked={disliked.includes(item.name)} onFavorite={onFavorite} onPreference={onPreference} />)}</div></> : <div className="dex-empty"><EmptyState title="这里暂时什么都没有" text="没找到这个，好像还没收录呢。换个分类看看吧～" /><PixelButton tone="cream" onClick={() => { onQueryChange(''); onFilterChange('all') }}>清除筛选</PixelButton></div>}
   </main>
 }

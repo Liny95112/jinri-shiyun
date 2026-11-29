@@ -1,0 +1,36 @@
+/* Shop menu surfaces. Fixed-size slice corners remain intact on variable-length labels. */
+:root{--menu-ink:#493329;--menu-cream:#fff7e7;--menu-display:ui-monospace,"Microsoft YaHei","PingFang SC",monospace}
+.page h1,.shortcuts-title,.modal-header strong{font-family:var(--menu-display);font-weight:900;letter-spacing:.06em}
+.page-intro h1,.shortcuts-title,.machine-intro h1{display:table;margin-inline:auto;border:10px solid transparent;border-image:url('./assets/pixel/menu/wood.png') 12 fill / 10px repeat;color:#fff8df;text-shadow:1px 2px #492e21;padding:2px 14px;font-size:clamp(20px,5vw,28px);line-height:1.35}
+.pixel-card,.pixel-modal,.result-menu-card,.home-shortcuts,.fortune-card{border:8px solid transparent;border-image:url('./assets/pixel/menu/paper.png') 12 fill / 8px repeat;box-shadow:2px 3px #b79a7b}
+.pixel-button,.tab-row button,.filter-chip,.dex-search{border:6px solid transparent;border-image:url('./assets/pixel/menu/ivory.png') 10 fill / 6px repeat;color:var(--menu-ink);box-shadow:0 2px #8c6951;min-height:44px;image-rendering:pixelated}
+.pixel-button--coral{border-image-source:url('./assets/pixel/menu/lacquer.png');color:#fff9e9}
+.pixel-button--mint,.filter-chip.is-selected,.tab-row button.active{border-image-source:url('./assets/pixel/menu/selected.png');color:#fffbea;text-shadow:1px 1px #454a31}
+.filter-chip,.tab-row button{border-image-source:url('./assets/pixel/menu/tab.png')}
+.dex-search{border-image-source:url('./assets/pixel/menu/search.png')}
+.dex-search span{font-size:0;width:20px;height:20px;background:url('./assets/pixel/menu/lens.png') center/contain no-repeat}
+.dex-page .page-intro{position:relative;padding:16px 12px 13px 72px;border:8px solid transparent;border-image:url('./assets/pixel/menu/paper.png') 12 fill / 8px repeat}
+.dex-page .page-intro:before{content:"";position:absolute;left:8px;top:24px;width:48px;height:48px;background:url('./assets/pixel/menu/book.png') center/contain no-repeat;image-rendering:pixelated}
+.dex-page .page-intro h1{font-size:20px;padding:0 5px}
+.dex-card__icon{width:64px;height:64px;border:0;background:none}
+.dex-card__icon img{width:64px;height:64px}
+.dex-card__copy strong{font-size:18px;color:var(--menu-ink)}
+.dex-card__copy small,.dex-card__tags span{color:#684c39}
+.dex-card__actions button{min-height:44px;border:0;border-bottom:2px solid #b69979;background:#f4e7cc;color:var(--menu-ink)}
+.dex-card__actions button:before{content:"";width:16px;height:16px;display:inline-block;vertical-align:middle;margin-right:3px;background:center/contain no-repeat;image-rendering:pixelated}
+.dex-card__actions button:nth-child(1):before{background-image:url('./assets/pixel/menu/star.png')}
+.dex-card__actions button:nth-child(2):before{background-image:url('./assets/pixel/menu/heart.png')}
+.dex-card__actions button:nth-child(3):before{background-image:url('./assets/pixel/menu/dislike.png')}
+.dex-card__actions button.is-active{background:#e2ebce;color:#3e4936}
+.dex-summary:after{content:"";width:48px;height:12px;background:url('./assets/pixel/menu/divider.png') center/contain no-repeat}
+.modal-header:after{content:"";width:18px;height:18px;background:url('./assets/pixel/menu/corner.png') center/contain no-repeat;order:-1}
+.section-title__number{background:#a44938;color:white}
+button:focus-visible,input:focus-visible{outline:3px solid #416155;outline-offset:2px}
+.home-choice--drink,.home-choice--drink strong,.home-choice--drink small,.home-choice--drink span:last-child{color:#fff}
+.home-choice.home-choice--drink{background-color:#547354;text-shadow:none}
+.home-shortcuts .shortcuts-title{position:static;transform:none;display:block;width:fit-content;margin:0 auto 12px;padding:0 8px;line-height:1.25}
+.home-shortcuts.pixel-card{padding-top:8px}
+.dex-page :is(.dex-tabs button,.filter-chip,.dex-draw){border:5px solid transparent;border-image:url('./assets/pixel/menu/key-white.png') 5 fill / 5px stretch;background:transparent;box-shadow:none;color:#413b35;text-shadow:none}
+.dex-page :is(.dex-tabs button.active,.filter-chip.is-selected){border-image-source:url('./assets/pixel/menu/key-sage.png');color:#263a29}
+.dex-page .dex-draw{border-image-source:url('./assets/pixel/menu/key-teal.png');color:white}
+.dex-page .page-intro h1{border:0;background:none;color:#274c48;text-shadow:none;margin:4px 0;padding:0}

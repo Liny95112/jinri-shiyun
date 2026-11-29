@@ -1,0 +1,26 @@
+/* The walnut cover and cream order slip share the catalogue palette. */
+.app-shell:has(.picker-page){background:#332923}
+.app-shell:has(.picker-page) .app-header{background:#514034;color:#f3e7d1;border-color:#cda56d}
+.app-shell:has(.picker-page) .app-header button{background:#f3e7d1;color:#332923;border-color:#cda56d;box-shadow:none}
+.picker-page{background:#332923;color:#332923;padding-block:16px}
+.order-heading{display:flex;align-items:center;justify-content:space-between;padding:8px 16px;background:#514034;border-left:4px solid #cda56d;color:#f3e7d1}
+.order-heading span{font-size:12px;letter-spacing:.12em;color:#f3e7d1}
+.picker-page .order-heading h1{font:900 clamp(23px,6vw,29px)/1.3 var(--menu-display);letter-spacing:.04em;margin:2px 0;text-shadow:none;color:#f3e7d1}
+.order-heading img{image-rendering:pixelated}
+.order-sheet{padding:0 12px;background:#f3e7d1}
+.order-sheet .filter-group{margin:0;padding:12px 0;border:0;border-bottom:1px dashed #cda56d}
+.order-sheet .filter-group:last-child{border:0}
+.order-sheet .section-title{align-items:center;margin-bottom:8px}
+.order-sheet .section-title h2{font-size:16px;color:#332923}
+.order-sheet .section-title__number{height:auto;min-width:24px;background:transparent;color:#514034;border:0;border-right:2px solid #cda56d;box-shadow:none}
+.order-sheet .chip-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(65px,1fr));gap:6px}
+.order-sheet .mood-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.menu-option{display:flex;align-items:center;justify-content:center;gap:5px;min-width:0;min-height:44px;padding:4px 2px;font:inherit;font-size:14px;font-weight:650;color:#514034;background:#f3e7d1;border:1px solid #c9b89e;border-bottom:2px solid #ac987e;cursor:pointer;line-height:1.25}
+.menu-option i{width:6px;height:6px;border:1px solid #89735c;flex:none}
+.menu-option[aria-pressed=true]{background:#cda56d;color:#332923;border-color:#796347}
+.menu-option[aria-pressed=true] i{background:#514034;border-color:#514034;box-shadow:1px 1px #f3e7d1}
+.menu-option:active{transform:translateY(2px)}
+.menu-option:focus-visible{outline:2px solid #514034;outline-offset:1px}
+.order-submit{position:sticky;bottom:0;padding:10px 0 max(10px,env(safe-area-inset-bottom));background:#332923;z-index:2}
+.order-submit .pixel-button{border:2px solid #cda56d;border-bottom:4px solid #997544;background:#cda56d;color:#332923;text-shadow:none;font-size:18px;min-height:52px;box-shadow:none}
+@media(max-width:350px){.order-sheet{padding-inline:8px}.menu-option{font-size:13px}.order-sheet .chip-list{gap:5px}}

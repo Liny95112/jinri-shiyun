@@ -1,3 +1,4 @@
+import { ShareCard } from '../components/ShareCard'
 import confirmHeart from '../assets/pixel/ui/heart.png'
 import favoriteArt from '../assets/pixel/ui/favorite.png'
 import { itemArt } from '../lib/itemArt'
@@ -152,5 +153,6 @@ export function ResultPage({ kind, result, favorite, accepted, onAccept, onRerol
       </>}
     </div>
     <AnimatePresence>{modal && <PixelModal title={`为什么不想${verb}？`} onClose={() => setModal(false)}><p className="modal-copy">告诉食运精灵，下次会更懂你。</p><div className="modal-options"><button onClick={() => reject('today')}>今天不想 <span>→</span></button><button onClick={() => reject('always')}>一直都不喜欢 <span>→</span></button><button onClick={() => reject('recent')}>最近刚{verb}过 <span>→</span></button></div></PixelModal>}</AnimatePresence>
-  </main>
+  <ShareCard item={result.item} /></main>
 }
+

@@ -1,3 +1,4 @@
+import { ShareCard } from '../components/ShareCard'
 import { itemArt } from '../lib/itemArt'
 import { useEffect, useState } from 'react'
 import { useReducedMotion } from 'framer-motion'
@@ -150,6 +151,7 @@ export function DailyFortunePage({ fortune, food, drink, onDraw, onChoose }: {
         <div className="fortune-card__message fortune-step fortune-step--message"><span>今日食语</span><p>“{fortune.message}”</p></div>
         <div className="fortune-card__date">{fortune.date.replaceAll('-', '.')} · 今日食签已领取 ✓</div>
       </PixelCard>
+      <ShareCard fortune={fortune} food={food} drink={drink} />
       <div className="fortune-actions">
         <PixelButton size="large" whileTap={{ y: 2 }} className="full-width" disabled={!food || fortune.acceptedFood} onClick={() => onChoose('food')}>{fortune.acceptedFood ? '已记入最近吃喝 ✓' : '就吃这个 ↗'}</PixelButton>
         <PixelButton tone="mint" size="large" whileTap={{ y: 2 }} className="full-width" disabled={!drink || fortune.acceptedDrink} onClick={() => onChoose('drink')}>{fortune.acceptedDrink ? '已记入最近吃喝 ✓' : '就喝这个 ↗'}</PixelButton>

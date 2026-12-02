@@ -33,7 +33,9 @@ export function HomePage({ onPick, onNavigate, onFortune, fortune, fortuneFood, 
     </button>
     <PixelCard className="home-shortcuts"><span className="shortcuts-title">我的小背包</span><div className="shortcuts-grid"><button type="button" onClick={() => onNavigate('preferences')}><img src={heartIcon} className="shortcut-icon pixel-sprite" alt="" />我的喜好</button><button type="button" onClick={() => onNavigate('history')}><img src={historyIcon} className="shortcut-icon pixel-sprite" alt="" />最近吃喝</button><button type="button" onClick={() => onNavigate('favorites')}><img src={favoriteIcon} className="shortcut-icon pixel-sprite" alt="" />收藏结果</button></div></PixelCard>
     <button className="dex-home-entry" type="button" onClick={() => onNavigate('dex')}><img src={dexIcon} className="dex-entry-icon pixel-sprite" alt="" /><strong>美食图鉴</strong><small>翻翻收录的美味</small><span aria-hidden="true">›</span></button>
+    <a className="dex-home-entry" href={`${import.meta.env.BASE_URL}diet/index.html`} style={{ color: "inherit", textDecoration: "none" }}><img src={foodIcon} className="dex-entry-icon pixel-sprite" alt="" /><strong>我的饮食计划</strong><span aria-hidden="true">›</span></a>
     <p className="home-footer">今天也要好好照顾自己呀</p>
     <small className="home-version">v{APP_VERSION}</small>
   </main>
 }
+

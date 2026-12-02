@@ -1,0 +1,3754 @@
+[
+  {
+    "id": "hotpot",
+    "name": "火锅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "bbq",
+    "name": "烤肉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "ramen",
+    "name": "拉面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "beef-rice",
+    "name": "牛肉饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sushi",
+    "name": "寿司",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "malatang",
+    "name": "麻辣烫",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "burger",
+    "name": "汉堡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fried-chicken",
+    "name": "炸鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "rice-noodle",
+    "name": "米线",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "rice-bowl",
+    "name": "盖饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "congee",
+    "name": "粥",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fried-rice",
+    "name": "炒饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "luosifen",
+    "name": "螺蛳粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "curry",
+    "name": "咖喱饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sandwich",
+    "name": "三明治",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pasta",
+    "name": "意面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "dumplings",
+    "name": "水饺",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "salad",
+    "name": "沙拉碗",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "baozi",
+    "name": "小笼包",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "skewers",
+    "name": "烤串",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fries",
+    "name": "薯条",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pancake",
+    "name": "煎饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "takoyaki",
+    "name": "章鱼小丸子",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cake",
+    "name": "草莓蛋糕",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "ice-cream",
+    "name": "冰淇淋",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "bread",
+    "name": "奶油面包",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pudding",
+    "name": "焦糖布丁",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tanghulu",
+    "name": "糖葫芦",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "spicy-dry-pot",
+    "name": "麻辣香锅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pickled-fish",
+    "name": "酸菜鱼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chili-poached-fish",
+    "name": "水煮鱼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "grilled-fish",
+    "name": "烤鱼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chongqing-noodles",
+    "name": "重庆小面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "beef-noodles",
+    "name": "牛肉面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "lanzhou-beef-noodles",
+    "name": "兰州拉面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "zhajiang-noodles",
+    "name": "炸酱面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "scallion-oil-noodles",
+    "name": "葱油拌面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "wonton-noodles",
+    "name": "云吞面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "yangchun-noodles",
+    "name": "阳春面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cross-bridge-noodles",
+    "name": "过桥米线",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "guilin-rice-noodles",
+    "name": "桂林米粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "rice-rolls",
+    "name": "肠粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "wontons",
+    "name": "馄饨",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "potstickers",
+    "name": "锅贴",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pan-fried-buns",
+    "name": "生煎包",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "roujiamo",
+    "name": "肉夹馍",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "claypot-rice",
+    "name": "煲仔饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "braised-chicken-rice",
+    "name": "黄焖鸡米饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "braised-pork-leg-rice",
+    "name": "隆江猪脚饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "roast-duck-rice",
+    "name": "烧鸭饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "poached-chicken-rice",
+    "name": "白切鸡饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "salt-baked-chicken-rice",
+    "name": "盐焗鸡饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "char-siu-rice",
+    "name": "叉烧饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "beef-rice-bowl",
+    "name": "牛肉盖饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "beef-fried-rice",
+    "name": "牛肉炒饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "yangzhou-fried-rice",
+    "name": "扬州炒饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "egg-fried-rice",
+    "name": "蛋炒饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chicken-curry-rice",
+    "name": "咖喱鸡饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pork-rib-rice",
+    "name": "排骨饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "braised-pork-rice",
+    "name": "卤肉饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sichuan-hotpot",
+    "name": "四川火锅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chaoshan-beef-hotpot",
+    "name": "潮汕牛肉火锅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "coconut-chicken-hotpot",
+    "name": "椰子鸡火锅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tomato-hotpot",
+    "name": "番茄火锅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sukiyaki",
+    "name": "寿喜锅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "barbecue",
+    "name": "烧烤",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "korean-barbecue",
+    "name": "韩式烤肉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "teppanyaki",
+    "name": "铁板烧",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "roast-chicken",
+    "name": "烤鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "lamb-skewers",
+    "name": "烤羊肉串",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sashimi",
+    "name": "刺身",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tonkotsu-ramen",
+    "name": "豚骨拉面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "miso-ramen",
+    "name": "味噌拉面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "udon",
+    "name": "乌冬面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "soba",
+    "name": "荞麦面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "japanese-curry-rice",
+    "name": "日式咖喱饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "gyudon",
+    "name": "牛丼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "oyakodon",
+    "name": "亲子丼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "eel-rice",
+    "name": "鳗鱼饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tempura",
+    "name": "天妇罗",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tonkatsu-rice",
+    "name": "炸猪排饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "japanese-fried-chicken",
+    "name": "日式炸鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "okonomiyaki",
+    "name": "大阪烧",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "takoyaki-balls",
+    "name": "章鱼烧",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "ochazuke",
+    "name": "茶泡饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "onigiri",
+    "name": "日式饭团",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "yakitori",
+    "name": "鸡肉串烧",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "korean-bibimbap",
+    "name": "韩式拌饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "budae-jjigae",
+    "name": "部队锅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "korean-fried-chicken",
+    "name": "韩式炸鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tteokbokki",
+    "name": "辣炒年糕",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "kimchi-fried-rice",
+    "name": "泡菜炒饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "korean-cold-noodles",
+    "name": "韩式冷面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "stone-pot-bibimbap",
+    "name": "石锅拌饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "korean-pork-belly",
+    "name": "韩式烤五花肉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cheeseburger",
+    "name": "芝士汉堡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fried-wings",
+    "name": "炸鸡翅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "hot-dog",
+    "name": "热狗",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pizza",
+    "name": "披萨",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "bolognese-pasta",
+    "name": "意大利肉酱面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cream-pasta",
+    "name": "奶油意面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "seafood-pasta",
+    "name": "海鲜意面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "steak",
+    "name": "牛排",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "grilled-chicken-steak",
+    "name": "烤鸡排",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "bagel",
+    "name": "贝果",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "caesar-salad",
+    "name": "凯撒沙拉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "plain-congee",
+    "name": "白粥",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "century-egg-congee",
+    "name": "皮蛋瘦肉粥",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "seafood-congee",
+    "name": "海鲜粥",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "millet-congee",
+    "name": "小米粥",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chicken-soup-noodles",
+    "name": "鸡汤面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tomato-egg-noodles",
+    "name": "番茄鸡蛋面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "steamed-egg",
+    "name": "蒸蛋",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "clear-broth-rice-noodles",
+    "name": "清汤粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "mushroom-soup",
+    "name": "菌菇汤",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chicken-soup",
+    "name": "鸡汤",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pork-rib-soup",
+    "name": "排骨汤",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "egg-waffle",
+    "name": "鸡蛋仔",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "hand-grab-pancake",
+    "name": "手抓饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "jianbing-guozi",
+    "name": "煎饼果子",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "grilled-cold-noodles",
+    "name": "烤冷面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "stinky-tofu",
+    "name": "臭豆腐",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fried-skewers",
+    "name": "炸串",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "wolf-tooth-potatoes",
+    "name": "狼牙土豆",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "crispy-potatoes",
+    "name": "锅巴土豆",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "salt-pepper-chicken",
+    "name": "盐酥鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chicken-popcorn",
+    "name": "鸡米花",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fried-rice-cakes",
+    "name": "炸年糕",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "spring-rolls",
+    "name": "炸春卷",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "oden",
+    "name": "关东煮",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tea-eggs",
+    "name": "茶叶蛋",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "corn",
+    "name": "玉米",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "roasted-sweet-potato",
+    "name": "烤红薯",
+    "kind": "food",
+    "status": "限定规格",
+    "ingredient": "yam",
+    "condition": "仅无盐烤制、去皮后称可食瓤重"
+  },
+  {
+    "id": "grilled-sausage",
+    "name": "烤肠",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "rice-ball",
+    "name": "饭团",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "kimbap",
+    "name": "紫菜包饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tiramisu",
+    "name": "提拉米苏",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cheesecake",
+    "name": "芝士蛋糕",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chocolate-cake",
+    "name": "巧克力蛋糕",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "basque-cheesecake",
+    "name": "巴斯克蛋糕",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "crepe-cake",
+    "name": "千层蛋糕",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "swiss-roll",
+    "name": "瑞士卷",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cream-puff",
+    "name": "泡芙",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "crepe",
+    "name": "可丽饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "waffle",
+    "name": "华夫饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fluffy-pancakes",
+    "name": "松饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "plain-pudding",
+    "name": "布丁",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "double-skin-milk",
+    "name": "双皮奶",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "taro-balls",
+    "name": "芋圆",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "grass-jelly",
+    "name": "烧仙草",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tofu-pudding",
+    "name": "豆花",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "ice-jelly",
+    "name": "冰粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "herbal-jelly",
+    "name": "龟苓膏",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "red-bean-soup",
+    "name": "红豆汤",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sago-dessert",
+    "name": "西米露",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sundae",
+    "name": "圣代",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "ice-lolly",
+    "name": "雪糕",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "donut",
+    "name": "甜甜圈",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cookies",
+    "name": "曲奇",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chocolate",
+    "name": "巧克力",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "macaron",
+    "name": "马卡龙",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "egg-filled-pancake",
+    "name": "鸡蛋灌饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "scallion-pancake",
+    "name": "葱油饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "youtiao-soy-milk",
+    "name": "油条豆浆",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tofu-pudding-breakfast",
+    "name": "豆腐脑",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "shaomai",
+    "name": "烧麦",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pork-steamed-bun",
+    "name": "鲜肉包",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "vegetable-steamed-bun",
+    "name": "菜包",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "custard-bun",
+    "name": "奶黄包",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "shanghai-sticky-rice-roll",
+    "name": "粢饭团",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "boat-congee",
+    "name": "艇仔粥",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "eight-treasure-congee",
+    "name": "八宝粥",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pumpkin-congee",
+    "name": "南瓜粥",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "shrimp-dumplings",
+    "name": "虾饺",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "turnip-cake",
+    "name": "萝卜糕",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sticky-rice-chicken",
+    "name": "糯米鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "char-siu-bun",
+    "name": "叉烧包",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "wuhan-hot-dry-noodles",
+    "name": "热干面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chili-oil-noodles",
+    "name": "油泼面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "knife-cut-noodles",
+    "name": "刀削面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "shaanxi-saozi-noodles",
+    "name": "臊子面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "yibin-burning-noodles",
+    "name": "宜宾燃面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "dandan-noodles",
+    "name": "担担面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "intestine-noodles",
+    "name": "肥肠面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sour-soup-noodles",
+    "name": "酸汤面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cold-noodles",
+    "name": "凉面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "liangpi",
+    "name": "凉皮",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "intestine-rice-noodles",
+    "name": "肥肠粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sweet-potato-vermicelli",
+    "name": "红薯粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "potato-noodles",
+    "name": "土豆粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "hunan-rice-noodles",
+    "name": "湖南米粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "changde-beef-rice-noodles",
+    "name": "常德牛肉粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "nanchang-mixed-rice-noodles",
+    "name": "南昌拌粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "xinjiang-fried-rice-noodles",
+    "name": "新疆炒米粉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sour-soup-rice-noodles",
+    "name": "酸汤米线",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "spicy-rice-noodles",
+    "name": "麻辣米线",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "grilled-meat-rice",
+    "name": "烤肉饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "teriyaki-chicken-rice",
+    "name": "照烧鸡饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "hainan-chicken-rice",
+    "name": "海南鸡饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "beef-curry-rice",
+    "name": "咖喱牛肉饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "gyudon-sliced-beef-rice",
+    "name": "肥牛饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chicken-leg-rice",
+    "name": "鸡腿饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cantonese-roast-meat-rice",
+    "name": "烧肉饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sausage-claypot-rice",
+    "name": "腊味煲仔饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "rib-claypot-rice",
+    "name": "排骨煲仔饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "kongpao-chicken-rice",
+    "name": "宫保鸡丁盖饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "yuxiang-pork-rice",
+    "name": "鱼香肉丝盖饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tomato-egg-rice",
+    "name": "番茄鸡蛋盖饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "curry-pork-cutlet-rice",
+    "name": "咖喱猪排饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fried-chicken-cutlet-rice",
+    "name": "鸡排饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "taiwanese-bento",
+    "name": "台式便当",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "yuxiang-shredded-pork",
+    "name": "鱼香肉丝",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "kongpao-chicken",
+    "name": "宫保鸡丁",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pepper-fried-pork",
+    "name": "辣椒炒肉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "twice-cooked-pork",
+    "name": "回锅肉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "red-braised-pork",
+    "name": "红烧肉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sweet-sour-pork",
+    "name": "糖醋里脊",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "mapo-tofu",
+    "name": "麻婆豆腐",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tomato-scrambled-eggs",
+    "name": "番茄炒蛋",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "di-san-xian",
+    "name": "地三鲜",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "dry-pot-cauliflower",
+    "name": "干锅花菜",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "beer-braised-duck",
+    "name": "啤酒鸭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "spicy-saliva-chicken",
+    "name": "口水鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sweet-sour-ribs",
+    "name": "糖醋排骨",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cola-chicken-wings",
+    "name": "可乐鸡翅",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "garlic-shrimp",
+    "name": "蒜蓉虾",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chopped-chili-fish-head",
+    "name": "剁椒鱼头",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "steamed-fish",
+    "name": "清蒸鱼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "maoxuewang",
+    "name": "毛血旺",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "poached-spicy-pork",
+    "name": "水煮肉片",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "dry-pot-shrimp",
+    "name": "干锅虾",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "dry-pot-bullfrog",
+    "name": "干锅牛蛙",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chicken-claypot",
+    "name": "鸡公煲",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "paper-wrapped-fish",
+    "name": "纸包鱼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "spicy-crayfish",
+    "name": "小龙虾",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sichuan-skewer-hotpot",
+    "name": "串串香",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "maocai",
+    "name": "冒菜",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "bonbon-chicken",
+    "name": "钵钵鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "iron-pot-stew",
+    "name": "铁锅炖",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "salmon-sushi",
+    "name": "三文鱼寿司",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "seared-sushi",
+    "name": "炙烤寿司",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "seafood-don",
+    "name": "海鲜丼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tendon",
+    "name": "天丼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "japanese-omurice",
+    "name": "日式蛋包饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tamagoyaki",
+    "name": "玉子烧",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "japanese-croquette",
+    "name": "可乐饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "kimchi-soup",
+    "name": "泡菜汤",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "korean-seafood-tofu-soup",
+    "name": "海鲜豆腐汤",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "korean-soybean-paste-soup",
+    "name": "韩式大酱汤",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "korean-black-bean-noodles",
+    "name": "韩式炸酱面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "kimchi-pancake",
+    "name": "泡菜饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "seafood-pancake",
+    "name": "海鲜饼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "margherita-pizza",
+    "name": "玛格丽特披萨",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "durian-pizza",
+    "name": "榴莲披萨",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "cheese-baked-rice",
+    "name": "芝士焗饭",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "mexican-chicken-wrap",
+    "name": "墨西哥鸡肉卷",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "panini",
+    "name": "帕尼尼",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "chicken-breast-salad",
+    "name": "鸡胸肉沙拉",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "french-toast",
+    "name": "法式吐司",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "mcdonalds-big-mac",
+    "name": "麦当劳 · 巨无霸",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "mcdonalds-spicy-chicken-burger",
+    "name": "麦当劳 · 麦辣鸡腿堡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "mcdonalds-nuggets",
+    "name": "麦当劳 · 麦乐鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "kfc-spicy-chicken-burger",
+    "name": "肯德基 · 香辣鸡腿堡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "kfc-original-recipe-chicken",
+    "name": "肯德基 · 原味鸡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "kfc-beijing-chicken-wrap",
+    "name": "肯德基 · 老北京鸡肉卷",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "burger-king-whopper",
+    "name": "汉堡王 · 皇堡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "tastien-chinese-burger",
+    "name": "塔斯汀 · 中国汉堡",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "pizza-hut-pizza",
+    "name": "必胜客 · 披萨",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "saizeriya-pasta",
+    "name": "萨莉亚 · 意大利面",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fried-chicken-cutlet",
+    "name": "鸡排",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fried-mushrooms",
+    "name": "炸蘑菇",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "fried-lotus-root",
+    "name": "炸藕盒",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "sizzling-tofu",
+    "name": "铁板豆腐",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "souffle",
+    "name": "舒芙蕾",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "egg-tart",
+    "name": "蛋挞",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "black-sesame-paste",
+    "name": "芝麻糊",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "almond-tofu-dessert",
+    "name": "杏仁豆腐",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "snow-skin-mochi",
+    "name": "雪媚娘",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "daifuku",
+    "name": "大福",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "dorayaki",
+    "name": "铜锣烧",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "taiyaki",
+    "name": "鲷鱼烧",
+    "kind": "food",
+    "status": "待补充"
+  },
+  {
+    "id": "milk-tea",
+    "name": "珍珠奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "brown-sugar",
+    "name": "黑糖鲜奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "taro-milk",
+    "name": "芋泥奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "americano",
+    "name": "美式咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "iced-americano",
+    "name": "冰美式",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "latte",
+    "name": "热拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "iced-latte",
+    "name": "冰拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "lemon-tea",
+    "name": "柠檬茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "peach-tea",
+    "name": "蜜桃果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "grapefruit-tea",
+    "name": "西柚果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "oolong",
+    "name": "乌龙茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "matcha-latte",
+    "name": "抹茶拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "hot-cocoa",
+    "name": "热可可",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "soy-milk",
+    "name": "热豆浆",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cola",
+    "name": "可乐",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "sparkling-water",
+    "name": "气泡水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "orange-soda",
+    "name": "橘子汽水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mango-sago",
+    "name": "杨枝甘露",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "strawberry-milk",
+    "name": "草莓牛乳",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "classic-milk-tea",
+    "name": "原味奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "brown-sugar-boba-tea",
+    "name": "黑糖珍珠奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "roasted-milk-tea",
+    "name": "烤奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "taro-ball-milk-tea",
+    "name": "芋圆奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "red-bean-milk-tea",
+    "name": "红豆奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coconut-jelly-milk-tea",
+    "name": "椰果奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "pudding-milk-tea",
+    "name": "布丁奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "matcha-milk-tea",
+    "name": "抹茶奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "oolong-milk-tea",
+    "name": "乌龙奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "jasmine-milk-green-tea",
+    "name": "茉莉奶绿",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "osmanthus-milk-tea",
+    "name": "桂花奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "thick-milk-tea",
+    "name": "厚乳奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "milk-foam-tea",
+    "name": "奶盖茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "duckshit-lemon-tea",
+    "name": "鸭屎香柠檬茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "passion-fruit-tea",
+    "name": "百香果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "grape-fruit-tea",
+    "name": "葡萄果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "peach-fruit-tea",
+    "name": "桃子果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "strawberry-fruit-tea",
+    "name": "草莓果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "orange-fruit-tea",
+    "name": "橙子果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "grapefruit-honey-tea",
+    "name": "西柚茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mango-fruit-tea",
+    "name": "芒果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "green-grape-tea",
+    "name": "青提果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "lychee-fruit-tea",
+    "name": "荔枝果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "waxberry-fruit-tea",
+    "name": "杨梅果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "pineapple-fruit-tea",
+    "name": "菠萝果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "watermelon-juice",
+    "name": "西瓜汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "orange-juice",
+    "name": "橙汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "apple-juice",
+    "name": "苹果汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "grape-juice",
+    "name": "葡萄汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coconut-water",
+    "name": "椰子水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "hot-americano",
+    "name": "热美式",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "classic-latte",
+    "name": "拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coconut-latte",
+    "name": "生椰拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "oat-latte",
+    "name": "燕麦拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "vanilla-latte",
+    "name": "香草拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "caramel-latte",
+    "name": "焦糖拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mocha",
+    "name": "摩卡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cappuccino",
+    "name": "卡布奇诺",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "flat-white",
+    "name": "澳白",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cold-brew",
+    "name": "冷萃咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "caramel-macchiato",
+    "name": "焦糖玛奇朵",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "jasmine-tea",
+    "name": "茉莉花茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "tieguanyin",
+    "name": "铁观音",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "puer-tea",
+    "name": "普洱茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "black-tea",
+    "name": "红茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "green-tea",
+    "name": "绿茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "osmanthus-oolong",
+    "name": "桂花乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "white-peach-oolong",
+    "name": "白桃乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "peach-oolong",
+    "name": "蜜桃乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "barley-tea",
+    "name": "大麦茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "brown-rice-tea",
+    "name": "玄米茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "iced-cocoa",
+    "name": "冰可可",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "hot-milk",
+    "name": "热牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "strawberry-milk-drink",
+    "name": "草莓牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "banana-milk",
+    "name": "香蕉牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chocolate-milk",
+    "name": "巧克力牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coconut-milk",
+    "name": "椰奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "almond-milk",
+    "name": "杏仁露",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "red-bean-paste-drink",
+    "name": "红豆沙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mung-bean-paste-drink",
+    "name": "绿豆沙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "diet-cola",
+    "name": "无糖可乐",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "sprite",
+    "name": "雪碧",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "soda-water",
+    "name": "苏打水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "lemon-sparkling-water",
+    "name": "柠檬气泡水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "peach-sparkling-water",
+    "name": "桃子气泡水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "grape-sparkling-water",
+    "name": "葡萄气泡水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "probiotic-drink",
+    "name": "乳酸菌饮料",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yogurt",
+    "name": "酸奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "drinking-water",
+    "name": "饮用水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chagee-boya-juexian",
+    "name": "霸王茶姬 · 伯牙绝弦",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chagee-guifu-lanxiang",
+    "name": "霸王茶姬 · 桂馥兰香",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chagee-huatian-oolong",
+    "name": "霸王茶姬 · 花田乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chagee-qingmo-guanyin",
+    "name": "霸王茶姬 · 青沫观音",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chagee-wanli-mulan",
+    "name": "霸王茶姬 · 万里木兰",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chagee-baiwu-hongchen",
+    "name": "霸王茶姬 · 白雾红尘",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chagee-qingqing-nuoshan",
+    "name": "霸王茶姬 · 青青糯山",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-americano",
+    "name": "星巴克 · 美式咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-latte",
+    "name": "星巴克 · 拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-flat-white",
+    "name": "星巴克 · 馥芮白",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-cappuccino",
+    "name": "星巴克 · 卡布奇诺",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-mocha",
+    "name": "星巴克 · 摩卡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-caramel-macchiato",
+    "name": "星巴克 · 焦糖玛奇朵",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-cold-brew",
+    "name": "星巴克 · 冷萃咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-vanilla-latte",
+    "name": "星巴克 · 香草风味拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-hazelnut-latte",
+    "name": "星巴克 · 榛果风味拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-hot-chocolate",
+    "name": "星巴克 · 热巧克力",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-coconut-latte",
+    "name": "瑞幸 · 生椰拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-latte",
+    "name": "瑞幸 · 拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-americano",
+    "name": "瑞幸 · 美式",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-thick-milk-latte",
+    "name": "瑞幸 · 厚乳拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-velvet-latte",
+    "name": "瑞幸 · 丝绒拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-flat-white",
+    "name": "瑞幸 · 澳瑞白",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-orange-c-americano",
+    "name": "瑞幸 · 橙C美式",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "heytea-grape",
+    "name": "喜茶 · 多肉葡萄",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "heytea-strawberry-cheese",
+    "name": "喜茶 · 芝芝莓莓",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "heytea-brown-sugar-boba-milk",
+    "name": "喜茶 · 烤黑糖波波牛乳",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "naixue-grape-fruit-tea",
+    "name": "奈雪 · 霸气葡萄",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "naixue-orange-fruit-tea",
+    "name": "奈雪 · 霸气橙子",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chabaidao-mango-sago",
+    "name": "茶百道 · 杨枝甘露",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chabaidao-soy-milk-yuqi",
+    "name": "茶百道 · 豆乳玉麒麟",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chabaidao-taro-ball-milk-tea",
+    "name": "茶百道 · 招牌芋圆奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "guming-cheese-grape",
+    "name": "古茗 · 超A芝士葡萄",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "guming-boba-milk-tea",
+    "name": "古茗 · 珍珠奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "guming-lemon-tea",
+    "name": "古茗 · 柠檬茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "auntea-purple-rice-milk-tea",
+    "name": "沪上阿姨 · 血糯米奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "auntea-boba-milk-tea",
+    "name": "沪上阿姨 · 波波奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-boba-milk-tea",
+    "name": "CoCo · 珍珠奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-milk-tea-three-brothers",
+    "name": "CoCo · 奶茶三兄弟",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-passion-fruit-double",
+    "name": "CoCo · 鲜百香双响炮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-taro-barley-milk",
+    "name": "CoCo · 鲜芋青稞牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mixue-fresh-lemon-water",
+    "name": "蜜雪冰城 · 冰鲜柠檬水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mixue-boba-milk-tea",
+    "name": "蜜雪冰城 · 珍珠奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mixue-peach-four-seasons-tea",
+    "name": "蜜雪冰城 · 蜜桃四季春",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mixue-orange-drink",
+    "name": "蜜雪冰城 · 棒打鲜橙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "shuyi-grass-jelly-milk-tea",
+    "name": "书亦烧仙草 · 牛奶烧仙草",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "hazelnut-latte",
+    "name": "榛果拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "pour-over-coffee",
+    "name": "手冲咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "nitro-cold-brew",
+    "name": "氮气冷萃",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "iced-drip-coffee",
+    "name": "冰滴咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "da-hong-pao-tea",
+    "name": "大红袍",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "white-tea",
+    "name": "白茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "matcha-tea",
+    "name": "抹茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cold-brew-oolong",
+    "name": "冷泡乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cold-brew-green-tea",
+    "name": "冷泡绿茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "waxberry-juice",
+    "name": "杨梅汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mango-juice",
+    "name": "芒果汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "sour-plum-juice",
+    "name": "酸梅汤",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "kumquat-lemon-drink",
+    "name": "金桔柠檬",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "green-grape-drink",
+    "name": "青提饮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "grapefruit-drink",
+    "name": "西柚饮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "red-date-soy-milk",
+    "name": "红枣豆浆",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "honey-water",
+    "name": "蜂蜜水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "lemon-water",
+    "name": "柠檬水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "fruit-smoothie",
+    "name": "水果冰沙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "milkshake",
+    "name": "奶昔",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-peach-oolong",
+    "name": "星巴克 · 冰摇桃桃乌龙茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-berry-blackcurrant",
+    "name": "星巴克 · 冰摇红莓黑加仑茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-mango-herbal",
+    "name": "星巴克 · 冰摇芒果花草茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-grapefruit-black-tea",
+    "name": "星巴克 · 冰摇柚柚蜂蜜红茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-citrus-grapefruit-herbal",
+    "name": "星巴克 · 橘香柚柚花草茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-matcha-frappuccino",
+    "name": "星巴克 · 抹茶星冰乐",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-caramel-espresso-frappuccino",
+    "name": "星巴克 · 焦糖浓缩咖啡星冰乐",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-java-chip-frappuccino",
+    "name": "星巴克 · 摩卡可可碎片星冰乐",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "starbucks-affogato",
+    "name": "星巴克 · 阿馥奇朵",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-coconut-king-latte",
+    "name": "瑞幸 · 椰皇拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-lemon-c-americano",
+    "name": "瑞幸 · 柠C美式",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-coconut-jelly-latte",
+    "name": "瑞幸 · 椰子冻拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "luckin-coconut-cloud-latte",
+    "name": "瑞幸 · 椰云拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "naixue-avocado-yogurt",
+    "name": "奈雪 · 超能牛油果酸奶昔",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "naixue-blueberry-mulberry-yogurt",
+    "name": "奈雪 · 66颗蓝莓桑葚酸奶昔",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "naixue-matcha-coconut",
+    "name": "奈雪 · 浓抹干酪香水椰",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "naixue-yug-an",
+    "name": "奈雪 · 霸气玉油柑",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chabaidao-guava",
+    "name": "茶百道 · 粉上芭乐提",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chabaidao-green-grape-jasmine",
+    "name": "茶百道 · 青提茉莉",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chabaidao-watermelon-boba",
+    "name": "茶百道 · 西瓜啵啵",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chabaidao-sunny-grape-milk",
+    "name": "茶百道 · 阳光青提冰奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-original-milk-tea",
+    "name": "CoCo · CoCo奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-coconut-mango-sago",
+    "name": "CoCo · 生椰杨枝甘露",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-double-taro-green-milk",
+    "name": "CoCo · 双倍鲜芋奶绿",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-fresh-taro-milk",
+    "name": "CoCo · 鲜芋牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-mung-bean-ice",
+    "name": "CoCo · 现煮绿豆冰",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-jasmine-light-milk",
+    "name": "CoCo · 清香茉莉轻乳茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coco-hand-lemon-duck-shit",
+    "name": "CoCo · 手打柠檬鸭屎香",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mixue-strawberry-shake",
+    "name": "蜜雪冰城 · 草莓摇摇奶昔",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mixue-snow-top-coffee",
+    "name": "蜜雪冰城 · 雪王雪顶咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mixue-classic-thick-milk-tea",
+    "name": "蜜雪冰城 · 经典厚奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "nongfu-jasmine",
+    "name": "东方树叶 · 茉莉花茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "nongfu-green-mandarin-puer",
+    "name": "东方树叶 · 青柑普洱",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "nongfu-black-oolong",
+    "name": "东方树叶 · 黑乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coke-vanilla",
+    "name": "可口可乐 · 香草味",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coke-peach",
+    "name": "可口可乐 · 蜜桃味",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "fanta-orange",
+    "name": "芬达 · 橙味汽水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "fanta-apple",
+    "name": "芬达 · 苹果味汽水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "fanta-grape",
+    "name": "芬达 · 葡萄味汽水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "fanta-jasmine-peach",
+    "name": "芬达 · 茉莉蜜桃味汽水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "minute-maid-orange-pulp",
+    "name": "美汁源 · 果粒橙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "minute-maid-peach",
+    "name": "美汁源 · 汁汁桃桃",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "minute-maid-green-grape",
+    "name": "美汁源 · 青缇葡萄",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "minute-maid-red-grape",
+    "name": "美汁源 · 红缇葡萄",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "minute-maid-tropical-pulp",
+    "name": "美汁源 · 热带果粒",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "minute-maid-grape-sparkling",
+    "name": "美汁源 · 葡萄气泡饮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "minute-maid-peach-sparkling",
+    "name": "美汁源 · 蜜桃气泡饮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "jin-feng-oolong-milk-tea",
+    "name": "金凤乌龙鲜奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "jasmine-fresh-milk-tea",
+    "name": "茉莉鲜奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "four-seasons-milk-tea",
+    "name": "四季春鲜奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "tieguanyin-milk-tea",
+    "name": "铁观音奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "puer-milk-tea",
+    "name": "普洱奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "roasted-tea-milk",
+    "name": "焙茶鲜奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "black-sesame-milk-tea",
+    "name": "黑芝麻奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "osmanthus-fermented-rice-milk-tea",
+    "name": "桂花酒酿奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coconut-milk-tea",
+    "name": "椰香奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "purple-rice-milk-tea",
+    "name": "紫米奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "grass-jelly-milk-tea",
+    "name": "仙草奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "sea-salt-oolong-milk-cap",
+    "name": "海盐奶盖乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "sea-salt-green-milk-cap",
+    "name": "海盐奶盖绿茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cheese-matcha",
+    "name": "芝士抹茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cheese-oolong",
+    "name": "芝士乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "rose-milk-tea",
+    "name": "玫瑰奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "black-tea-latte",
+    "name": "红茶拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "longan-red-date-milk-tea",
+    "name": "桂圆红枣奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "peanut-milk-tea",
+    "name": "花生奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "ginger-milk-tea",
+    "name": "姜汁奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "single-espresso",
+    "name": "意式浓缩",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "lungo",
+    "name": "长萃浓缩",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "ristretto",
+    "name": "短萃浓缩",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "espresso-macchiato",
+    "name": "浓缩玛奇朵",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "piccolo-latte",
+    "name": "短笛拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cortado",
+    "name": "可塔朵",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "dirty-coffee",
+    "name": "脏脏咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "espresso-tonic",
+    "name": "气泡浓缩咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "honey-americano",
+    "name": "蜂蜜美式",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "grapefruit-americano",
+    "name": "西柚美式",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coconut-water-americano",
+    "name": "椰子水美式",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "salted-caramel-latte",
+    "name": "海盐焦糖拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "pistachio-latte",
+    "name": "开心果拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cinnamon-latte",
+    "name": "肉桂拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "pumpkin-spice-latte",
+    "name": "南瓜香料拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "black-sesame-latte",
+    "name": "黑芝麻拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "rose-latte",
+    "name": "玫瑰拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "tiramisu-latte",
+    "name": "提拉米苏拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "decaf-americano",
+    "name": "低因美式",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "decaf-latte",
+    "name": "低因拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "kumquat-passion-tea",
+    "name": "金桔百香果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "perfume-lemon-tea",
+    "name": "香水柠檬茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "plum-lemon-tea",
+    "name": "话梅柠檬茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "watermelon-oolong",
+    "name": "西瓜乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "grape-oolong",
+    "name": "葡萄乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "peach-jasmine",
+    "name": "桃桃茉莉",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "lychee-black-tea",
+    "name": "荔枝红茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mango-oolong",
+    "name": "芒果乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "pineapple-jasmine",
+    "name": "菠萝茉莉",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "waxberry-green-tea",
+    "name": "杨梅绿茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "strawberry-jasmine",
+    "name": "草莓茉莉",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "orange-black-tea",
+    "name": "香橙红茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "apple-oolong",
+    "name": "苹果乌龙",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "blueberry-tea",
+    "name": "蓝莓果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mulberry-tea",
+    "name": "桑葚果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "pomegranate-tea",
+    "name": "石榴果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "green-plum-green-tea",
+    "name": "青梅绿茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "guava-tea",
+    "name": "芭乐果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yugan-tea",
+    "name": "油柑果茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "banana-mango-smoothie",
+    "name": "香蕉芒果昔",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "blueberry-yogurt-smoothie",
+    "name": "蓝莓酸奶昔",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "strawberry-banana-smoothie",
+    "name": "草莓香蕉昔",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "avocado-yogurt-smoothie",
+    "name": "牛油果酸奶昔",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "carrot-apple-juice",
+    "name": "胡萝卜苹果汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "celery-apple-juice",
+    "name": "西芹苹果汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "dragon-fruit-juice",
+    "name": "火龙果汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "pomegranate-juice",
+    "name": "石榴汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "passion-fruit-juice",
+    "name": "百香果汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "blueberry-juice",
+    "name": "蓝莓汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "kiwi-juice",
+    "name": "奇异果汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "guava-juice",
+    "name": "芭乐汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "ginger-ale",
+    "name": "姜汁汽水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "tonic-water",
+    "name": "汤力水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "root-beer",
+    "name": "沙士",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cherry-cola",
+    "name": "樱桃可乐",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "cream-soda",
+    "name": "忌廉汽水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "vanilla-soda",
+    "name": "香草汽水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "bitter-lemon",
+    "name": "苦柠檬汽水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "lime-soda",
+    "name": "青柠苏打",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yuzu-soda",
+    "name": "柚子苏打",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "apple-soda",
+    "name": "苹果苏打",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "orange-sparkling",
+    "name": "橙子气泡饮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "lemon-electrolyte",
+    "name": "柠檬电解质水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "peach-electrolyte",
+    "name": "蜜桃电解质水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "isotonic-sports-drink",
+    "name": "运动电解质饮料",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "kombucha",
+    "name": "康普茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "black-bean-soy-milk",
+    "name": "黑豆豆浆",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "peanut-soy-milk",
+    "name": "花生豆浆",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "five-grain-soy-milk",
+    "name": "五谷豆浆",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "purple-rice-soy-milk",
+    "name": "紫米豆浆",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "oat-milk",
+    "name": "燕麦奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "walnut-drink",
+    "name": "核桃露",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "coix-water",
+    "name": "薏仁水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "red-date-longan-tea",
+    "name": "红枣桂圆茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "ginger-date-tea",
+    "name": "姜枣茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "brown-sugar-ginger-water",
+    "name": "红糖姜茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chrysanthemum-tea",
+    "name": "菊花茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "goji-chrysanthemum-tea",
+    "name": "枸杞菊花茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "rose-herbal-tea",
+    "name": "玫瑰花茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "hibiscus-tea",
+    "name": "洛神花茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mint-herbal-tea",
+    "name": "薄荷茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "chamomile-tea",
+    "name": "洋甘菊茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "lemon-ginger-tea",
+    "name": "柠檬姜茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "osmanthus-herbal-tea",
+    "name": "桂花茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "citron-tea",
+    "name": "蜂蜜柚子茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "hawthorn-tea",
+    "name": "山楂茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "tangerine-peel-tea",
+    "name": "陈皮茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "winter-melon-tea",
+    "name": "冬瓜茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "bamboo-sugarcane-water",
+    "name": "茅根竹蔗水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "corn-silk-tea",
+    "name": "玉米须茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "peach-gum-tremella-drink",
+    "name": "桃胶银耳饮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "red-bean-coix-water",
+    "name": "红豆薏米水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "sesame-walnut-paste-drink",
+    "name": "芝麻核桃饮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yam-millet-drink",
+    "name": "山药小米饮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "oat-grain-drink",
+    "name": "燕麦谷物饮",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "walnut-milk",
+    "name": "核桃牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "taro-milk-drink",
+    "name": "香芋牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "papaya-milk",
+    "name": "木瓜牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "red-bean-milk",
+    "name": "红豆牛奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "black-sesame-soy-drink",
+    "name": "黑芝麻豆乳",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yihetang-roasted-milk-tea",
+    "name": "益禾堂 · 益禾烤奶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yihetang-mint-green-milk",
+    "name": "益禾堂 · 薄荷奶绿",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yihetang-hefeng-green-milk",
+    "name": "益禾堂 · 禾风奶绿",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yihetang-grass-jelly",
+    "name": "益禾堂 · 益杯烧仙草",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yihetang-mint-lemon-water",
+    "name": "益禾堂 · 薄荷柠檬水",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "yihetang-lemon-wheat-green",
+    "name": "益禾堂 · 柠檬小麦青汁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "alittle-boba-milk-tea",
+    "name": "1点点 · 波霸奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "alittle-small-pearl-milk-tea",
+    "name": "1点点 · 小珍珠奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "alittle-four-seasons-pearl-coconut",
+    "name": "1点点 · 四季春珍波椰",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "alittle-pudding-milk-tea",
+    "name": "1点点 · 布丁奶茶",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mstand-latte",
+    "name": "M Stand · 拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mstand-oat-cookie-latte",
+    "name": "M Stand · 燕麦曲奇拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mstand-roasted-nut-latte",
+    "name": "M Stand · 香烤坚果拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mstand-toffee-cheese-coffee",
+    "name": "M Stand · 太妃芝士奶咖",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mstand-coconut-latte",
+    "name": "M Stand · 浓郁椰香拿铁",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "mstand-fresh-coconut-iced-coffee",
+    "name": "M Stand · 鲜椰冰咖",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "shuyi-coconut-grass-jelly",
+    "name": "书亦烧仙草 · 生椰烧仙草",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "shuyi-signature-grass-jelly",
+    "name": "书亦烧仙草 · 书亦烧仙草",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "shuyi-grape-jasmine-green-milk",
+    "name": "书亦烧仙草 · 葡萄茉莉奶绿",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "shuyi-strawberry-pudding-green-milk",
+    "name": "书亦烧仙草 · 草莓布丁奶绿",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "shuyi-orange-camellia",
+    "name": "书亦烧仙草 · 橙漫山茶花",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "shuyi-mulberry-coconut-strawberry",
+    "name": "书亦烧仙草 · 黑桑葚生椰莓莓",
+    "kind": "drink",
+    "status": "待补充"
+  },
+  {
+    "id": "tims-fresh-brewed-coffee",
+    "name": "Tims · 鲜萃咖啡",
+    "kind": "drink",
+    "status": "待补充"
+  }
+]

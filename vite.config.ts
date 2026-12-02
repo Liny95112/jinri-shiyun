@@ -33,7 +33,7 @@ export default defineConfig({
         ]
       },
       workbox: {
-        globPatterns: ['**/*.{js,css,html,svg,png,ico}'],
+        globPatterns: ['**/*.{js,css,html,svg,png,ico}', 'diet/**/*.mjs', 'diet/nutrition/*.json'],
         // Online visits should read the current Pages HTML before falling back offline.
         navigateFallback: null,
         directoryIndex: null,
@@ -48,8 +48,19 @@ export default defineConfig({
             fetchOptions: { cache: 'reload' },
             precacheFallback: { fallbackURL: `${base}index.html` }
           }
+        }, {
+          urlPattern: ({ request, url, sameOrigin }) =>
+            request.mode === 'navigate' && sameOrigin &&
+            url.pathname === new URL('diet/', self.location.href).pathname,
+          handler: 'NetworkOnly',
+          options: {
+            fetchOptions: { cache: 'reload' },
+            precacheFallback: { fallbackURL: `${base}diet/index.html` }
+          }
         }]
       }
     })
   ]
 })
+
+

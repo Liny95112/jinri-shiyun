@@ -1,0 +1,902 @@
+[
+  {
+    "id": "banana-yogurt",
+    "name": "香蕉酸奶杯",
+    "parts": [
+      {
+        "id": "yogurt",
+        "amount": 300,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "banana",
+        "amount": 160,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 460,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "berry-yogurt",
+    "name": "草莓蓝莓酸奶杯",
+    "parts": [
+      {
+        "id": "low-yogurt",
+        "amount": 300,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "berry",
+        "amount": 100,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "blueberry",
+        "amount": 60,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 460,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "kiwi-yogurt",
+    "name": "猕猴桃酸奶杯",
+    "parts": [
+      {
+        "id": "yogurt",
+        "amount": 320,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "kiwi",
+        "amount": 140,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 460,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "apple-cheese",
+    "name": "苹果奶酪拼盘",
+    "parts": [
+      {
+        "id": "apple",
+        "amount": 240,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "cheddar",
+        "amount": 50,
+        "unit": "g",
+        "state": "成品"
+      }
+    ],
+    "yieldG": 290,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "egg-sandwich",
+    "name": "鸡蛋黄瓜三明治",
+    "parts": [
+      {
+        "id": "toast",
+        "amount": 120,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "egg",
+        "amount": 100,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "cucumber",
+        "amount": 60,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 280,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "avocado-toast",
+    "name": "牛油果全麦面包",
+    "parts": [
+      {
+        "id": "toast",
+        "amount": 100,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "avocado",
+        "amount": 90,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 190,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "cheese-tomato",
+    "name": "番茄奶酪三明治",
+    "parts": [
+      {
+        "id": "toast",
+        "amount": 120,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "tomato",
+        "amount": 90,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "cheddar",
+        "amount": 50,
+        "unit": "g",
+        "state": "成品"
+      }
+    ],
+    "yieldG": 260,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "yam-milk",
+    "name": "烤红薯配牛奶",
+    "parts": [
+      {
+        "id": "yam",
+        "amount": 320,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "milk",
+        "amount": 400,
+        "unit": "g",
+        "state": "成品"
+      }
+    ],
+    "yieldG": 720,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "chicken-rice",
+    "name": "鸡胸西兰花饭",
+    "parts": [
+      {
+        "id": "rice",
+        "amount": 320,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "chicken",
+        "amount": 170,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "broccoli",
+        "amount": 180,
+        "unit": "g",
+        "state": "熟"
+      }
+    ],
+    "yieldG": 670,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "beef-brown",
+    "name": "番茄牛肉糙米饭",
+    "parts": [
+      {
+        "id": "brown",
+        "amount": 300,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "beef",
+        "amount": 160,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "tomato",
+        "amount": 150,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 610,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "salmon-rice",
+    "name": "三文鱼毛豆饭",
+    "parts": [
+      {
+        "id": "rice",
+        "amount": 300,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "salmon",
+        "amount": 170,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "edamame",
+        "amount": 100,
+        "unit": "g",
+        "state": "熟"
+      }
+    ],
+    "yieldG": 570,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "quinoa-beans",
+    "name": "扁豆藜麦碗",
+    "parts": [
+      {
+        "id": "quinoa",
+        "amount": 260,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "beans",
+        "amount": 170,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "carrot",
+        "amount": 90,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 520,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "tofu-rice",
+    "name": "豆腐西兰花饭",
+    "parts": [
+      {
+        "id": "rice",
+        "amount": 320,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "tofu",
+        "amount": 200,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "broccoli",
+        "amount": 160,
+        "unit": "g",
+        "state": "熟"
+      }
+    ],
+    "yieldG": 680,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "egg-brown",
+    "name": "蛋香毛豆糙米饭",
+    "parts": [
+      {
+        "id": "brown",
+        "amount": 310,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "egg",
+        "amount": 100,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "edamame",
+        "amount": 110,
+        "unit": "g",
+        "state": "熟"
+      }
+    ],
+    "yieldG": 520,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "chickpea-salad",
+    "name": "鹰嘴豆黄瓜沙拉",
+    "parts": [
+      {
+        "id": "chickpea",
+        "amount": 200,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "cucumber",
+        "amount": 140,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "tomato",
+        "amount": 120,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 460,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "chicken-salad",
+    "name": "鸡胸肉生菜沙拉",
+    "parts": [
+      {
+        "id": "chicken",
+        "amount": 180,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "lettuce",
+        "amount": 140,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "tomato",
+        "amount": 120,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 440,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "tofu-salad",
+    "name": "番茄嫩豆腐",
+    "parts": [
+      {
+        "id": "soft-tofu",
+        "amount": 300,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "tomato",
+        "amount": 150,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 450,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "salmon-quinoa",
+    "name": "三文鱼菠菜藜麦碗",
+    "parts": [
+      {
+        "id": "salmon",
+        "amount": 160,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "spinach",
+        "amount": 80,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "quinoa",
+        "amount": 270,
+        "unit": "g",
+        "state": "熟"
+      }
+    ],
+    "yieldG": 510,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "fruit-bowl",
+    "name": "橙子香蕉水果碗",
+    "parts": [
+      {
+        "id": "orange",
+        "amount": 200,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "banana",
+        "amount": 140,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "kiwi",
+        "amount": 120,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 460,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "broccoli-egg",
+    "name": "鸡蛋西兰花拼盘",
+    "parts": [
+      {
+        "id": "egg",
+        "amount": 110,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "broccoli",
+        "amount": 190,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "carrot",
+        "amount": 70,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 370,
+    "servings": 2,
+    "method": "按列示可食状态称重，直接组合，含配餐液体；不另加油盐。"
+  },
+  {
+    "id": "peanut-bagel",
+    "name": "花生香蕉酸奶贝果",
+    "parts": [
+      {
+        "id": "bagel",
+        "amount": 100,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "peanut",
+        "amount": 20,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "banana",
+        "amount": 80,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "greek",
+        "amount": 100,
+        "unit": "g",
+        "state": "成品"
+      }
+    ],
+    "yieldG": 300,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "walnut-toast",
+    "name": "核桃苹果酸奶吐司",
+    "parts": [
+      {
+        "id": "toast",
+        "amount": 80,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "walnuts",
+        "amount": 20,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "apple",
+        "amount": 100,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "greek",
+        "amount": 150,
+        "unit": "g",
+        "state": "成品"
+      }
+    ],
+    "yieldG": 350,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "egg-bagel",
+    "name": "鸡蛋芝士贝果",
+    "parts": [
+      {
+        "id": "bagel",
+        "amount": 100,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "egg",
+        "amount": 50,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "cheddar",
+        "amount": 20,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "tomato",
+        "amount": 60,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 230,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "seed-yogurt",
+    "name": "香蕉南瓜籽酸奶碗",
+    "parts": [
+      {
+        "id": "greek",
+        "amount": 180,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "banana",
+        "amount": 100,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "pepitas",
+        "amount": 20,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "toast",
+        "amount": 60,
+        "unit": "g",
+        "state": "成品"
+      }
+    ],
+    "yieldG": 360,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "tuna-pasta",
+    "name": "金枪鱼番茄全麦意面",
+    "parts": [
+      {
+        "id": "pasta",
+        "amount": 200,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "tuna",
+        "amount": 75,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "tomato",
+        "amount": 60,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "avocado",
+        "amount": 50,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 385,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "chicken-pasta",
+    "name": "鸡肉核桃意面",
+    "parts": [
+      {
+        "id": "pasta",
+        "amount": 200,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "chicken",
+        "amount": 90,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "walnuts",
+        "amount": 20,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "broccoli",
+        "amount": 60,
+        "unit": "g",
+        "state": "熟"
+      }
+    ],
+    "yieldG": 370,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "soybean-rice",
+    "name": "双豆糙米饭",
+    "parts": [
+      {
+        "id": "brown",
+        "amount": 220,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "soybeans",
+        "amount": 100,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "edamame",
+        "amount": 50,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "carrot",
+        "amount": 40,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 410,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "salmon-couscous",
+    "name": "三文鱼古斯米",
+    "parts": [
+      {
+        "id": "couscous",
+        "amount": 200,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "salmon",
+        "amount": 100,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "pepitas",
+        "amount": 15,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "broccoli",
+        "amount": 60,
+        "unit": "g",
+        "state": "熟"
+      }
+    ],
+    "yieldG": 375,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "peanut-rice",
+    "name": "花生鸡肉拌饭",
+    "parts": [
+      {
+        "id": "rice",
+        "amount": 230,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "chicken",
+        "amount": 85,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "peanut",
+        "amount": 20,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "cucumber",
+        "amount": 70,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 405,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "beef-pasta",
+    "name": "牛肉番茄全麦意面",
+    "parts": [
+      {
+        "id": "pasta",
+        "amount": 210,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "beef",
+        "amount": 90,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "tomato",
+        "amount": 80,
+        "unit": "g",
+        "state": "生"
+      },
+      {
+        "id": "cheddar",
+        "amount": 20,
+        "unit": "g",
+        "state": "成品"
+      }
+    ],
+    "yieldG": 400,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "tofu-seed-rice",
+    "name": "南瓜籽豆腐拌饭",
+    "parts": [
+      {
+        "id": "rice",
+        "amount": 220,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "tofu",
+        "amount": 120,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "pepitas",
+        "amount": 20,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "broccoli",
+        "amount": 65,
+        "unit": "g",
+        "state": "熟"
+      }
+    ],
+    "yieldG": 425,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  },
+  {
+    "id": "chickpea-bagel",
+    "name": "鹰嘴豆金枪鱼贝果",
+    "parts": [
+      {
+        "id": "bagel",
+        "amount": 110,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "chickpea",
+        "amount": 80,
+        "unit": "g",
+        "state": "熟"
+      },
+      {
+        "id": "tuna",
+        "amount": 70,
+        "unit": "g",
+        "state": "成品"
+      },
+      {
+        "id": "avocado",
+        "amount": 45,
+        "unit": "g",
+        "state": "生"
+      }
+    ],
+    "yieldG": 305,
+    "servings": 1,
+    "method": "按所列可食状态称重后搭配；酱料和配菜按列示重量计，不另加油盐。"
+  }
+]

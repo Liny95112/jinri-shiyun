@@ -1,0 +1,1178 @@
+[
+  {
+    "id": "rice",
+    "name": "白长粒米饭（强化）",
+    "category": "主食",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 130.0,
+      "proteinG": 2.69,
+      "fatG": 0.28,
+      "carbG": 28.17,
+      "fiberG": 0.4,
+      "sodiumMg": 1.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Rice, white, long-grain, regular, enriched, cooked",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/168878/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fiberG": "1395793",
+      "sodiumMg": "1395797",
+      "proteinG": "1395817",
+      "fatG": "1395841",
+      "carbG": "1395842",
+      "kcal": "1395843"
+    }
+  },
+  {
+    "id": "raw-rice",
+    "name": "白长粒米（强化）",
+    "category": "主食",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 365.0,
+      "proteinG": 7.13,
+      "fatG": 0.66,
+      "carbG": 79.95,
+      "fiberG": 1.3,
+      "sodiumMg": 5.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Rice, white, long-grain, regular, raw, enriched",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/168877/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1395695",
+      "carbG": "1395696",
+      "kcal": "1395697",
+      "proteinG": "1395721",
+      "fiberG": "1395726",
+      "sodiumMg": "1395730"
+    }
+  },
+  {
+    "id": "brown",
+    "name": "糙米饭",
+    "category": "主食",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 123.0,
+      "proteinG": 2.74,
+      "fatG": 0.97,
+      "carbG": 25.58,
+      "fiberG": 1.6,
+      "sodiumMg": 4.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fiberG": "1462853",
+      "sodiumMg": "1462857",
+      "proteinG": "1462868",
+      "fatG": "1462901",
+      "carbG": "1462902",
+      "kcal": "1462903"
+    }
+  },
+  {
+    "id": "quinoa",
+    "name": "熟藜麦",
+    "category": "主食",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 120.0,
+      "proteinG": 4.4,
+      "fatG": 1.92,
+      "carbG": 21.3,
+      "fiberG": 2.8,
+      "sodiumMg": 7.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Quinoa, cooked",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "proteinG": "1398900",
+      "fiberG": "1398910",
+      "sodiumMg": "1398914",
+      "fatG": "1398924",
+      "carbG": "1398957",
+      "kcal": "1398958"
+    }
+  },
+  {
+    "id": "toast",
+    "name": "全麦面包",
+    "category": "主食",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 252.0,
+      "proteinG": 12.45,
+      "fatG": 3.5,
+      "carbG": 42.71,
+      "fiberG": 6.0,
+      "sodiumMg": 455.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Bread, whole-wheat, commercially prepared",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/172688/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1715444",
+      "carbG": "1715445",
+      "kcal": "1715446",
+      "proteinG": "1715490",
+      "fiberG": "1715498",
+      "sodiumMg": "1715502"
+    }
+  },
+  {
+    "id": "yam",
+    "name": "无盐烤红薯瓤",
+    "category": "主食",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 90.0,
+      "proteinG": 2.01,
+      "fatG": 0.15,
+      "carbG": 20.71,
+      "fiberG": 3.3,
+      "sodiumMg": 36.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Sweet potato, cooked, baked in skin, flesh, without salt",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/168483/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "carbG": "1364253",
+      "kcal": "1364254",
+      "sodiumMg": "1364296",
+      "fatG": "1364310",
+      "fiberG": "1364333",
+      "proteinG": "1364334"
+    }
+  },
+  {
+    "id": "chicken",
+    "name": "去皮烤鸡胸肉",
+    "category": "肉鱼",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 165.0,
+      "proteinG": 31.02,
+      "fatG": 3.57,
+      "carbG": 0.0,
+      "fiberG": 0.0,
+      "sodiumMg": 74.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Chicken, broilers or fryers, breast, meat only, cooked, roasted",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/171477/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1613018",
+      "carbG": "1613019",
+      "kcal": "1613020",
+      "proteinG": "1613048",
+      "fiberG": "1613050",
+      "sodiumMg": "1613054"
+    }
+  },
+  {
+    "id": "beef",
+    "name": "煎熟牛肉碎（90%瘦）",
+    "category": "肉鱼",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 230.0,
+      "proteinG": 28.45,
+      "fatG": 12.04,
+      "carbG": 0.0,
+      "fiberG": 0.0,
+      "sodiumMg": 87.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Beef, ground, 90% lean meat / 10% fat, crumbles, cooked, pan-browned",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/171794/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "kcal": "1641169",
+      "carbG": "1641174",
+      "fiberG": "1641185",
+      "sodiumMg": "1641189",
+      "proteinG": "1641192",
+      "fatG": "1641247"
+    }
+  },
+  {
+    "id": "salmon",
+    "name": "干热烹熟养殖大西洋鲑",
+    "category": "肉鱼",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 206.0,
+      "proteinG": 22.1,
+      "fatG": 12.35,
+      "carbG": 0.0,
+      "fiberG": 0.0,
+      "sodiumMg": 61.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Fish, salmon, Atlantic, farmed, cooked, dry heat",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/175168/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1918222",
+      "carbG": "1918223",
+      "proteinG": "1918224",
+      "fiberG": "1918245",
+      "sodiumMg": "1918249",
+      "kcal": "1918253"
+    }
+  },
+  {
+    "id": "egg",
+    "name": "水煮全蛋",
+    "category": "蛋奶",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 155.0,
+      "proteinG": 12.58,
+      "fatG": 10.61,
+      "carbG": 1.12,
+      "fiberG": 0.0,
+      "sodiumMg": 124.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Egg, whole, cooked, hard-boiled",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/173424/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fiberG": "1777845",
+      "kcal": "1777847",
+      "proteinG": "1777860",
+      "sodiumMg": "1777865",
+      "fatG": "1777904",
+      "carbG": "1777905"
+    }
+  },
+  {
+    "id": "milk",
+    "name": "全脂牛奶（添加维D）",
+    "category": "蛋奶",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 61.0,
+      "proteinG": 3.15,
+      "fatG": 3.25,
+      "carbG": 4.8,
+      "fiberG": 0.0,
+      "sodiumMg": 43.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/171265/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1595682",
+      "carbG": "1595708",
+      "kcal": "1595709",
+      "fiberG": "1595725",
+      "sodiumMg": "1595737",
+      "proteinG": "1595742"
+    }
+  },
+  {
+    "id": "yogurt",
+    "name": "全脂原味酸奶",
+    "category": "蛋奶",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 61.0,
+      "proteinG": 3.47,
+      "fatG": 3.25,
+      "carbG": 4.66,
+      "fiberG": 0.0,
+      "sodiumMg": 46.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Yogurt, plain, whole milk",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/171284/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "kcal": "1597393",
+      "proteinG": "1597420",
+      "fiberG": "1597423",
+      "sodiumMg": "1597427",
+      "fatG": "1597435",
+      "carbG": "1597436"
+    }
+  },
+  {
+    "id": "low-yogurt",
+    "name": "低脂原味酸奶",
+    "category": "蛋奶",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 63.0,
+      "proteinG": 5.25,
+      "fatG": 1.55,
+      "carbG": 7.04,
+      "fiberG": 0.0,
+      "sodiumMg": 70.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Yogurt, plain, low fat",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/170886/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "kcal": "1562642",
+      "fatG": "1562670",
+      "carbG": "1562671",
+      "proteinG": "1562677",
+      "fiberG": "1562679",
+      "sodiumMg": "1562683"
+    }
+  },
+  {
+    "id": "cheddar",
+    "name": "切片熟成切达奶酪",
+    "category": "蛋奶",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 410.0,
+      "proteinG": 24.25,
+      "fatG": 33.82,
+      "carbG": 2.13,
+      "fiberG": 0.0,
+      "sodiumMg": 644.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Cheese, cheddar, sharp, sliced",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/170899/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "proteinG": "1563749",
+      "fiberG": "1563756",
+      "sodiumMg": "1563760",
+      "fatG": "1563819",
+      "carbG": "1563820",
+      "kcal": "1563821"
+    }
+  },
+  {
+    "id": "tofu",
+    "name": "硬豆腐（钙镁凝固）",
+    "category": "豆类",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 78.0,
+      "proteinG": 9.04,
+      "fatG": 4.17,
+      "carbG": 2.85,
+      "fiberG": 0.9,
+      "sodiumMg": 12.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/172448/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fiberG": "1696001",
+      "proteinG": "1696011",
+      "carbG": "1696024",
+      "kcal": "1696025",
+      "fatG": "1696041",
+      "sodiumMg": "1696048"
+    }
+  },
+  {
+    "id": "soft-tofu",
+    "name": "嫩豆腐（钙镁凝固）",
+    "category": "豆类",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 61.0,
+      "proteinG": 7.17,
+      "fatG": 3.69,
+      "carbG": 1.18,
+      "fiberG": 0.2,
+      "sodiumMg": 8.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/172449/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "kcal": "1696077",
+      "carbG": "1696085",
+      "proteinG": "1696086",
+      "fatG": "1696097",
+      "fiberG": "1696116",
+      "sodiumMg": "1696120"
+    }
+  },
+  {
+    "id": "beans",
+    "name": "无盐熟扁豆",
+    "category": "豆类",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 116.0,
+      "proteinG": 9.02,
+      "fatG": 0.38,
+      "carbG": 20.13,
+      "fiberG": 7.9,
+      "sodiumMg": 2.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Lentils, mature seeds, cooked, boiled, without salt",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/172421/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "carbG": "1693799",
+      "kcal": "1693800",
+      "proteinG": "1693807",
+      "fiberG": "1693809",
+      "sodiumMg": "1693813",
+      "fatG": "1693834"
+    }
+  },
+  {
+    "id": "chickpea",
+    "name": "无盐熟鹰嘴豆",
+    "category": "豆类",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 164.0,
+      "proteinG": 8.86,
+      "fatG": 2.59,
+      "carbG": 27.42,
+      "fiberG": 7.6,
+      "sodiumMg": 7.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/173757/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fiberG": "1804118",
+      "carbG": "1804149",
+      "kcal": "1804150",
+      "fatG": "1804172",
+      "sodiumMg": "1804183",
+      "proteinG": "1804186"
+    }
+  },
+  {
+    "id": "edamame",
+    "name": "熟制冷冻毛豆仁",
+    "category": "豆类",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 121.0,
+      "proteinG": 11.91,
+      "fatG": 5.2,
+      "carbG": 8.91,
+      "fiberG": 5.2,
+      "sodiumMg": 6.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Edamame, frozen, prepared",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/168411/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1358427",
+      "fiberG": "1358438",
+      "sodiumMg": "1358507",
+      "carbG": "1358517",
+      "kcal": "1358518",
+      "proteinG": "1358522"
+    }
+  },
+  {
+    "id": "banana",
+    "name": "香蕉",
+    "category": "水果",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 89.0,
+      "proteinG": 1.09,
+      "fatG": 0.33,
+      "carbG": 22.84,
+      "fiberG": 2.6,
+      "sodiumMg": 1.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Bananas, raw",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "carbG": "1817899",
+      "kcal": "1817900",
+      "fiberG": "1817936",
+      "sodiumMg": "1817940",
+      "proteinG": "1817943",
+      "fatG": "1817956"
+    }
+  },
+  {
+    "id": "apple",
+    "name": "带皮苹果",
+    "category": "水果",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 52.0,
+      "proteinG": 0.26,
+      "fatG": 0.17,
+      "carbG": 13.81,
+      "fiberG": 2.4,
+      "sodiumMg": 1.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/171688/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "carbG": "1631309",
+      "kcal": "1631310",
+      "fatG": "1631338",
+      "fiberG": "1631357",
+      "sodiumMg": "1631361",
+      "proteinG": "1631368"
+    }
+  },
+  {
+    "id": "berry",
+    "name": "草莓",
+    "category": "水果",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 32.0,
+      "proteinG": 0.67,
+      "fatG": 0.3,
+      "carbG": 7.68,
+      "fiberG": 2.0,
+      "sodiumMg": 1.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Strawberries, raw",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/167762/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1303221",
+      "fiberG": "1303222",
+      "proteinG": "1303225",
+      "sodiumMg": "1303232",
+      "carbG": "1303237",
+      "kcal": "1303238"
+    }
+  },
+  {
+    "id": "blueberry",
+    "name": "蓝莓",
+    "category": "水果",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 57.0,
+      "proteinG": 0.74,
+      "fatG": 0.33,
+      "carbG": 14.49,
+      "fiberG": 2.4,
+      "sodiumMg": 1.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Blueberries, raw",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/171711/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "sodiumMg": "1633235",
+      "carbG": "1633244",
+      "kcal": "1633245",
+      "fatG": "1633289",
+      "fiberG": "1633313",
+      "proteinG": "1633328"
+    }
+  },
+  {
+    "id": "kiwi",
+    "name": "绿肉猕猴桃",
+    "category": "水果",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 61.0,
+      "proteinG": 1.14,
+      "fatG": 0.52,
+      "carbG": 14.66,
+      "fiberG": 3.0,
+      "sodiumMg": 3.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Kiwifruit, green, raw",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/168153/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "proteinG": "1334387",
+      "fiberG": "1334393",
+      "fatG": "1334428",
+      "sodiumMg": "1334455",
+      "carbG": "1334470",
+      "kcal": "1334471"
+    }
+  },
+  {
+    "id": "avocado",
+    "name": "牛油果",
+    "category": "水果",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 160.0,
+      "proteinG": 2.0,
+      "fatG": 14.66,
+      "carbG": 8.53,
+      "fiberG": 6.7,
+      "sodiumMg": 7.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Avocados, raw, all commercial varieties",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/171705/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "proteinG": "1632735",
+      "fiberG": "1632738",
+      "sodiumMg": "1632742",
+      "fatG": "1632765",
+      "carbG": "1632813",
+      "kcal": "1632814"
+    }
+  },
+  {
+    "id": "orange",
+    "name": "橙子",
+    "category": "水果",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 47.0,
+      "proteinG": 0.94,
+      "fatG": 0.12,
+      "carbG": 11.75,
+      "fiberG": 2.4,
+      "sodiumMg": 0.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Oranges, raw, all commercial varieties",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/169097/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1413017",
+      "carbG": "1413018",
+      "kcal": "1413019",
+      "fiberG": "1413038",
+      "sodiumMg": "1413042",
+      "proteinG": "1413045"
+    }
+  },
+  {
+    "id": "cucumber",
+    "name": "带皮黄瓜",
+    "category": "蔬菜",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 15.0,
+      "proteinG": 0.65,
+      "fatG": 0.11,
+      "carbG": 3.63,
+      "fiberG": 0.5,
+      "sodiumMg": 2.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Cucumber, with peel, raw",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "carbG": "1358223",
+      "kcal": "1358224",
+      "sodiumMg": "1358270",
+      "fatG": "1358295",
+      "fiberG": "1358328",
+      "proteinG": "1358332"
+    }
+  },
+  {
+    "id": "tomato",
+    "name": "红番茄",
+    "category": "蔬菜",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 18.0,
+      "proteinG": 0.88,
+      "fatG": 0.2,
+      "carbG": 3.89,
+      "fiberG": 1.2,
+      "sodiumMg": 5.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Tomatoes, red, ripe, raw, year round average",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "carbG": "1525333",
+      "kcal": "1525334",
+      "fatG": "1525365",
+      "fiberG": "1525369",
+      "sodiumMg": "1525373",
+      "proteinG": "1525376"
+    }
+  },
+  {
+    "id": "lettuce",
+    "name": "罗马生菜",
+    "category": "蔬菜",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 17.0,
+      "proteinG": 1.23,
+      "fatG": 0.3,
+      "carbG": 3.29,
+      "fiberG": 2.1,
+      "sodiumMg": 8.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Lettuce, cos or romaine, raw",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/169247/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "carbG": "1426988",
+      "kcal": "1426989",
+      "sodiumMg": "1426994",
+      "fatG": "1427004",
+      "fiberG": "1427038",
+      "proteinG": "1427042"
+    }
+  },
+  {
+    "id": "carrot",
+    "name": "胡萝卜",
+    "category": "蔬菜",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 41.0,
+      "proteinG": 0.93,
+      "fatG": 0.24,
+      "carbG": 9.58,
+      "fiberG": 2.8,
+      "sodiumMg": 69.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Carrots, raw",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/170393/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "sodiumMg": "1519930",
+      "proteinG": "1519940",
+      "fatG": "1519947",
+      "carbG": "1519995",
+      "kcal": "1519996",
+      "fiberG": "1520031"
+    }
+  },
+  {
+    "id": "spinach",
+    "name": "菠菜",
+    "category": "蔬菜",
+    "state": "生",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 23.0,
+      "proteinG": 2.86,
+      "fatG": 0.39,
+      "carbG": 3.63,
+      "fiberG": 2.2,
+      "sodiumMg": 79.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Spinach, raw",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "proteinG": "1362463",
+      "sodiumMg": "1362468",
+      "fiberG": "1362494",
+      "fatG": "1362527",
+      "carbG": "1362528",
+      "kcal": "1362529"
+    }
+  },
+  {
+    "id": "broccoli",
+    "name": "无盐水煮西兰花（沥干）",
+    "category": "蔬菜",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 35.0,
+      "proteinG": 2.38,
+      "fatG": 0.41,
+      "carbG": 7.18,
+      "fiberG": 3.3,
+      "sodiumMg": 41.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Broccoli, cooked, boiled, drained, without salt",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/169967/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1483734",
+      "fiberG": "1483766",
+      "sodiumMg": "1483770",
+      "proteinG": "1483773",
+      "carbG": "1483809",
+      "kcal": "1483810"
+    }
+  },
+  {
+    "id": "almonds",
+    "name": "无盐干烤巴旦木",
+    "category": "坚果",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 598.0,
+      "proteinG": 20.96,
+      "fatG": 52.54,
+      "carbG": 21.01,
+      "fiberG": 10.9,
+      "sodiumMg": 3.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Nuts, almonds, dry roasted, without salt added",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/170158/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fiberG": "1499347",
+      "sodiumMg": "1499350",
+      "fatG": "1499358",
+      "carbG": "1499359",
+      "kcal": "1499360",
+      "proteinG": "1499395"
+    }
+  },
+  {
+    "id": "walnuts",
+    "name": "核桃仁",
+    "category": "坚果",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 654.0,
+      "proteinG": 15.23,
+      "fatG": 65.21,
+      "carbG": 13.71,
+      "fiberG": 6.7,
+      "sodiumMg": 2.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Nuts, walnuts, english",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/170187/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "carbG": "1501868",
+      "kcal": "1501869",
+      "proteinG": "1501908",
+      "fiberG": "1501915",
+      "sodiumMg": "1501919",
+      "fatG": "1501955"
+    }
+  },
+  {
+    "id": "pepitas",
+    "name": "无盐烤南瓜籽仁",
+    "category": "坚果",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 574.0,
+      "proteinG": 29.84,
+      "fatG": 49.05,
+      "carbG": 14.71,
+      "fiberG": 6.5,
+      "sodiumMg": 18.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Seeds, pumpkin and squash seed kernels, roasted, without salt",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/170557/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "proteinG": "1533009",
+      "fiberG": "1533016",
+      "sodiumMg": "1533020",
+      "fatG": "1533056",
+      "carbG": "1533057",
+      "kcal": "1533058"
+    }
+  },
+  {
+    "id": "peanut",
+    "name": "无盐顺滑花生酱",
+    "category": "坚果",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 598.0,
+      "proteinG": 22.21,
+      "fatG": 51.36,
+      "carbG": 22.31,
+      "fiberG": 5.0,
+      "sodiumMg": 17.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Peanut butter, smooth style, without salt",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/172470/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "sodiumMg": "1697582",
+      "proteinG": "1697629",
+      "fiberG": "1697635",
+      "fatG": "1697676",
+      "carbG": "1697677",
+      "kcal": "1697678"
+    }
+  },
+  {
+    "id": "pasta",
+    "name": "熟全麦意面",
+    "category": "主食",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 149.0,
+      "proteinG": 5.99,
+      "fatG": 1.71,
+      "carbG": 30.07,
+      "fiberG": 3.9,
+      "sodiumMg": 4.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Pasta, whole-wheat, cooked (Includes foods for USDA's Food Distribution Program)",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/168910/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1398262",
+      "carbG": "1398263",
+      "kcal": "1398264",
+      "proteinG": "1398314",
+      "fiberG": "1398321",
+      "sodiumMg": "1398325"
+    }
+  },
+  {
+    "id": "couscous",
+    "name": "熟古斯米",
+    "category": "主食",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 112.0,
+      "proteinG": 3.79,
+      "fatG": 0.16,
+      "carbG": 23.22,
+      "fiberG": 1.4,
+      "sodiumMg": 5.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Couscous, cooked",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/169700/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1462469",
+      "carbG": "1462470",
+      "kcal": "1462471",
+      "fiberG": "1462509",
+      "sodiumMg": "1462513",
+      "proteinG": "1462517"
+    }
+  },
+  {
+    "id": "bagel",
+    "name": "原味强化贝果",
+    "category": "主食",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 275.0,
+      "proteinG": 10.5,
+      "fatG": 1.6,
+      "carbG": 53.4,
+      "fiberG": 2.3,
+      "sodiumMg": 534.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Bagels, plain, enriched, without calcium propionate (includes onion, poppy, sesame)",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/175049/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1909874",
+      "carbG": "1909875",
+      "kcal": "1909876",
+      "proteinG": "1909899",
+      "sodiumMg": "1909907",
+      "fiberG": "1909927"
+    }
+  },
+  {
+    "id": "greek",
+    "name": "低脂原味希腊酸奶",
+    "category": "蛋奶",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 73.0,
+      "proteinG": 9.95,
+      "fatG": 1.92,
+      "carbG": 3.94,
+      "fiberG": 0.0,
+      "sodiumMg": 34.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Yogurt, Greek, plain, lowfat",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/170903/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1564272",
+      "carbG": "1564273",
+      "kcal": "1564274",
+      "proteinG": "1564331",
+      "fiberG": "1564339",
+      "sodiumMg": "1564343"
+    }
+  },
+  {
+    "id": "soybeans",
+    "name": "加盐水煮黄豆",
+    "category": "豆类",
+    "state": "熟",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 172.0,
+      "proteinG": 18.21,
+      "fatG": 8.97,
+      "carbG": 8.36,
+      "fiberG": 6.0,
+      "sodiumMg": 237.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Soybeans, mature seeds, cooked, boiled, with salt",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/174299/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fiberG": "1847555",
+      "proteinG": "1847562",
+      "carbG": "1847564",
+      "kcal": "1847565",
+      "fatG": "1847571",
+      "sodiumMg": "1847599"
+    }
+  },
+  {
+    "id": "tuna",
+    "name": "水浸淡色金枪鱼罐头（沥干）",
+    "category": "肉鱼",
+    "state": "成品",
+    "unit": "g",
+    "basis": 100,
+    "nutrients": {
+      "kcal": 86.0,
+      "proteinG": 19.44,
+      "fatG": 0.96,
+      "carbG": 0.0,
+      "fiberG": 0.0,
+      "sodiumMg": 247.0
+    },
+    "source": "USDA SR Legacy, April 2018",
+    "description": "Fish, tuna, light, canned in water, drained solids (Includes foods for USDA's Food Distribution Program)",
+    "sourceUrl": "https://fdc.nal.usda.gov/food-details/173709/nutrients",
+    "verified": "2026-12-01",
+    "sourceRows": {
+      "fatG": "1800248",
+      "kcal": "1800249",
+      "proteinG": "1800306",
+      "sodiumMg": "1800313",
+      "fiberG": "1800318",
+      "carbG": "1800319"
+    }
+  }
+]
